@@ -1,0 +1,2214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    RastinTJ — where to edit
+    1. Search for "const SITE" to change the Upwork URL, showreel, prices, turnaround phrase, and portfolio.
+    2. Search for "EDIT COPY" to change the sentences on the page.
+    3. The public URL is already https://rastintj.github.io in this <head> and in SITE.siteUrl.
+    Steps live in README.md.
+  -->
+  <title>RastinTJ — Captions that stay readable</title>
+  <meta name="description" content="RastinTJ edits short videos for creators and small brands. Adaptive black-and-white captions in English or Farsi, cinematic voice-over recuts, and clean audio. Hire on Upwork.">
+  <meta name="author" content="RastinTJ">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B0B0C">
+  <meta name="color-scheme" content="dark">
+  <!-- Public URL: https://rastintj.github.io — keep SITE.siteUrl in sync if this changes. -->
+  <link rel="canonical" href="https://rastintj.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RastinTJ">
+  <meta property="og:title" content="RastinTJ — Captions that stay readable on any footage">
+  <meta property="og:description" content="Adaptive black-and-white captions in English or Farsi, cinematic voice-over recuts, and clean audio. Hire RastinTJ on Upwork.">
+  <meta property="og:url" content="https://rastintj.github.io/">
+  <meta property="og:image" content="https://rastintj.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RastinTJ — Captions that stay readable on any footage">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RastinTJ — Captions that stay readable on any footage">
+  <meta name="twitter:description" content="Adaptive black-and-white captions in English or Farsi, cinematic voice-over recuts, and clean audio.">
+  <meta name="twitter:image" content="https://rastintj.github.io/assets/og.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Vazirmatn:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "RastinTJ",
+    "description": "Short-form video editing: adaptive captions in English and Farsi, cinematic voice-over recuts, and clean audio.",
+    "areaServed": "Worldwide",
+    "availableLanguage": ["English", "Persian"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Fredericton",
+      "addressRegion": "NB",
+      "addressCountry": "CA"
+    },
+    "url": "https://rastintj.github.io/"
+  }
+  </script>
+  <style>
+    :root {
+      --ink: #0B0B0C;
+      --paper: #F5F5F2;
+      --gold: #E8B84A;
+      --mute: #C8C6BE;
+      --line: rgba(245, 245, 242, 0.14);
+      --glass: rgba(245, 245, 242, 0.04);
+      color-scheme: dark;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 80% -10%, rgba(232, 184, 74, 0.08), transparent 55%),
+        var(--ink);
+      color: var(--paper);
+      font-family: Inter, sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      text-rendering: optimizeLegibility;
+    }
+    img, svg, video, iframe { max-width: 100%; }
+    body h1, body h2, body h3 {
+      font-family: "Space Grotesk", Inter, sans-serif;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.02;
+      margin: 0;
+      color: var(--paper);
+    }
+    body h1 {
+      font-size: clamp(2.7rem, 6vw, 5.5rem);
+      letter-spacing: -0.045em;
+      line-height: 0.92;
+      text-wrap: balance;
+    }
+    body h2 {
+      font-size: clamp(2rem, 4vw, 3.15rem);
+      letter-spacing: -0.04em;
+      text-wrap: balance;
+    }
+    body h3 { font-size: 1.3rem; }
+    p { margin: 0; }
+    a { color: inherit; }
+    button, a, summary { -webkit-tap-highlight-color: transparent; }
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+    .btn-gold:focus-visible { outline-color: var(--paper); }
+    ::selection { background: var(--gold); color: var(--ink); }
+    .skip {
+      position: absolute;
+      left: 0.75rem;
+      top: -4rem;
+      z-index: 80;
+      background: var(--gold);
+      color: var(--ink);
+      padding: 0.55rem 0.8rem;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 600;
+    }
+    .skip:focus { top: 0.75rem; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .shell { width: min(1120px, calc(100% - 1.5rem)); margin-inline: auto; }
+    .eyebrow {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 0.7rem;
+    }
+    .muted { color: var(--mute); }
+    .measure { max-width: 42rem; }
+    .filmbar {
+      height: 12px;
+      background: #050506;
+      box-shadow: inset 0 1px 0 rgba(232, 184, 74, 0.55), inset 0 -1px 0 rgba(232, 184, 74, 0.55);
+    }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(11, 11, 12, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(245, 245, 242, 0.08);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 4.15rem;
+    }
+    .wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      font-size: 1.02rem;
+      white-space: nowrap;
+    }
+    .wordmark .bar {
+      width: 8px;
+      height: 14px;
+      background: var(--gold);
+      display: inline-block;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.25rem;
+      margin-left: auto;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--mute);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .nav-links a:hover { color: var(--paper); }
+    .nav-cta { margin-left: auto; }
+    .menu-btn {
+      width: 42px;
+      height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      color: var(--paper);
+      border: 1px solid rgba(245, 245, 242, 0.22);
+      cursor: pointer;
+      flex: 0 0 auto;
+    }
+    .menu-btn svg { width: 20px; height: 20px; }
+    #mobile-menu {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      background: rgba(11, 11, 12, 0.98);
+      border-bottom: 1px solid var(--line);
+      padding: 0.25rem 1rem 0.8rem;
+      display: flex;
+      flex-direction: column;
+    }
+    #mobile-menu a {
+      text-decoration: none;
+      padding: 0.85rem 0;
+      border-top: 1px solid rgba(245, 245, 242, 0.08);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.15rem;
+    }
+    @media (min-width: 960px) {
+      .menu-btn { display: none; }
+      .nav-links { display: flex; }
+      .nav-cta { margin-left: 1.15rem; }
+      .wordmark { font-size: 1.15rem; }
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      min-height: 44px;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid transparent;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 600;
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      background: transparent;
+      color: var(--paper);
+    }
+    @media (min-width: 400px) {
+      .btn { font-size: 0.76rem; letter-spacing: 0.12em; padding: 0.7rem 1rem; }
+    }
+    .btn-gold { background: var(--gold); color: var(--ink); }
+    .btn-gold:hover { background: #f0c56a; }
+    .btn-ghost { border-color: rgba(245, 245, 242, 0.28); }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .text-link, .text-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      min-height: 44px;
+      color: var(--paper);
+      background: none;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      text-decoration: none;
+      font: inherit;
+      border-bottom: 1px solid transparent;
+    }
+    .text-link { border-bottom-color: rgba(232, 184, 74, 0.75); }
+    .text-link:hover, .text-btn:hover { color: var(--gold); }
+    .text-link svg, .text-btn svg { width: 16px; height: 16px; }
+    .hero-grid {
+      display: grid;
+      gap: 2.25rem;
+      padding: 2.25rem 0 3rem;
+      align-items: center;
+    }
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+        gap: 3rem;
+        padding: 3.4rem 0 4.2rem;
+      }
+    }
+    .sub {
+      margin-top: 1.1rem;
+      max-width: 38rem;
+      color: var(--mute);
+      font-size: 1.05rem;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.35rem; }
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.25rem;
+      margin-top: 0.35rem;
+      align-items: center;
+    }
+    .ask { margin-top: 0.85rem; }
+    .ask a { color: var(--gold); text-underline-offset: 0.22em; }
+    .ask a:hover { color: var(--paper); }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      list-style: none;
+      padding: 0;
+      margin: 1.2rem 0 0;
+    }
+    .pills li {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      border: 1px solid var(--line);
+      padding: 0.38rem 0.6rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.01em;
+    }
+    .pills li::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      flex: 0 0 auto;
+    }
+    .demo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      overflow: hidden;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(232, 184, 74, 0.28);
+    }
+    .scene { position: absolute; inset: 0; isolation: isolate; }
+    .scene-light { animation: caption-swap 8.4s ease-in-out infinite; }
+    @keyframes caption-swap {
+      0%, 34% { opacity: 0; }
+      46%, 84% { opacity: 1; }
+      96%, 100% { opacity: 0; }
+    }
+    .scene-dark {
+      background:
+        radial-gradient(55% 80% at 82% 42%, rgba(232, 184, 74, 0.22), transparent 60%),
+        linear-gradient(180deg, #1c1814 0%, #090908 100%);
+    }
+    .scene-light {
+      background: linear-gradient(180deg, #f7f4ee 0%, #ddd4c6 100%);
+    }
+    .window {
+      position: absolute;
+      right: 8%;
+      top: 18%;
+      width: 26%;
+      height: 52%;
+      overflow: hidden;
+      background:
+        linear-gradient(#140f0c, #140f0c) 50% 50% / 8% 100% no-repeat,
+        linear-gradient(#140f0c, #140f0c) 50% 50% / 100% 8% no-repeat,
+        linear-gradient(180deg, #f6e2b8, #e0a04a 46%, #6a3c20);
+      box-shadow: 0 0 60px rgba(232, 184, 74, 0.32);
+    }
+    .bokeh {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 248, 230, 0.5);
+    }
+    .b1 { width: 18%; height: 14%; left: 18%; top: 16%; }
+    .b2 { width: 10%; height: 8%; right: 16%; top: 38%; }
+    .b3 { width: 22%; height: 16%; left: 30%; bottom: 18%; opacity: 0.7; }
+    .figure { position: absolute; width: 28%; }
+    .scene-dark .figure { left: 12%; bottom: 24%; height: 50%; }
+    .scene-light .figure { left: 10%; top: 18%; height: 40%; width: 24%; }
+    .head {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      width: 48%;
+      aspect-ratio: 1 / 1.16;
+      transform: translateX(-50%);
+      border-radius: 50%;
+    }
+    .scene-dark .head {
+      background: radial-gradient(circle at 62% 38%, #5a4032, #1a120e 68%);
+      box-shadow: 10px 0 0 rgba(242, 215, 164, 0.18);
+    }
+    .scene-light .head { background: radial-gradient(circle at 40% 38%, #3a312b, #120f0d 70%); }
+    .hair {
+      position: absolute;
+      left: 50%;
+      top: -4%;
+      width: 104%;
+      height: 46%;
+      transform: translateX(-50%);
+      background: #120e0b;
+      border-radius: 50% 50% 42% 42%;
+    }
+    .shoulders {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 60%;
+      clip-path: polygon(8% 100%, 22% 18%, 50% 0, 80% 18%, 94% 100%);
+    }
+    .scene-dark .shoulders { background: #16120f; }
+    .scene-light .shoulders { background: #1a1613; }
+    .lb {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 9%;
+      background: #050506;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .lb.top { top: 0; box-shadow: inset 0 -1px 0 rgba(232, 184, 74, 0.65); }
+    .lb.bot { bottom: 0; box-shadow: inset 0 1px 0 rgba(232, 184, 74, 0.65); }
+    .burn {
+      position: absolute;
+      z-index: 3;
+      left: 8%;
+      right: 8%;
+      bottom: 14%;
+      margin: 0;
+      text-align: center;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .burn .en, .burn .fa { display: block; }
+    .demo-frame .burn .en {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(1.05rem, 2vw, 1.7rem);
+    }
+    .demo-frame .burn .fa {
+      font-family: Vazirmatn, Tahoma, sans-serif;
+      font-size: clamp(0.95rem, 1.6vw, 1.25rem);
+      margin-top: 0.28rem;
+      font-weight: 600;
+    }
+    .tone-dark, .scene-dark .burn { color: var(--paper); }
+    .tone-light, .scene-light .burn { color: #11110f; }
+    .tc {
+      position: absolute;
+      z-index: 3;
+      top: 13%;
+      left: 4%;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+    }
+    .scene-dark .tc { color: rgba(245, 245, 242, 0.72); }
+    .scene-light .tc { color: rgba(11, 11, 12, 0.62); }
+    .demo-tag {
+      position: absolute;
+      z-index: 5;
+      top: 13%;
+      right: 4%;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.64rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(11, 11, 12, 0.78);
+      border: 1px solid rgba(232, 184, 74, 0.45);
+      padding: 0.22rem 0.4rem;
+    }
+    .demo-note { margin-top: 0.7rem; color: var(--mute); font-size: 0.92rem; }
+    .section { padding: 4.25rem 0; }
+    @media (min-width: 800px) { .section { padding: 5.75rem 0; } }
+    .sec-head { max-width: 40rem; margin-bottom: 1.6rem; }
+    .sec-head h2 { margin: 0.2rem 0 0.7rem; }
+    .lede { color: var(--mute); max-width: 40rem; }
+    section, [id] { scroll-margin-top: 5.1rem; }
+    .service-grid {
+      display: grid;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .service-grid article { padding: 1.2rem 0.2rem 1.35rem; border-top: 1px solid var(--line); }
+    .service-grid article:first-child { border-top: 0; }
+    .service-grid h3 { font-size: 1.25rem; margin: 0.35rem 0 0.45rem; }
+    .service-grid p { color: var(--mute); }
+    .num {
+      font-family: "Space Grotesk", sans-serif;
+      color: var(--gold);
+      letter-spacing: 0.16em;
+      font-size: 0.78rem;
+    }
+    @media (min-width: 900px) {
+      .service-grid { grid-template-columns: repeat(4, 1fr); }
+      .service-grid article {
+        border-top: 0;
+        border-left: 1px solid var(--line);
+        padding: 1.35rem 1.1rem 1.5rem;
+      }
+      .service-grid article:first-child { border-left: 0; }
+    }
+    .audience { margin-top: 1rem; color: var(--mute); font-size: 0.95rem; }
+    .tabstrip {
+      display: flex;
+      gap: 0.15rem;
+      overflow-x: auto;
+      border-bottom: 1px solid var(--line);
+      scrollbar-width: thin;
+      scroll-snap-type: x proximity;
+    }
+    .tab-unit { display: flex; align-items: stretch; flex: 0 0 auto; scroll-snap-align: start; }
+    .tab, .tab-copy {
+      background: transparent;
+      border: 0;
+      color: var(--mute);
+      cursor: pointer;
+      font-family: "Space Grotesk", sans-serif;
+    }
+    .tab {
+      padding: 0.85rem 0.2rem 0.8rem 0.85rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .tab[aria-pressed="true"] {
+      color: var(--gold);
+      box-shadow: inset 0 -2px 0 var(--gold);
+    }
+    .tab-copy {
+      width: 2rem;
+      display: grid;
+      place-items: center;
+      color: rgba(200, 198, 190, 0.7);
+    }
+    .tab-copy svg { width: 14px; height: 14px; }
+    .tab-unit:has(.tab[aria-pressed="true"]) .tab-copy,
+    .tab-copy.is-copied { color: var(--gold); }
+    .copy-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.7rem 1rem;
+      margin-top: 0.9rem;
+    }
+    .copy-label {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .url {
+      flex: 1 1 14rem;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-family: ui-monospace, "Cascadia Mono", ui-monospace, monospace;
+      font-size: 0.78rem;
+      color: var(--mute);
+      border-bottom: 1px solid rgba(245, 245, 242, 0.16);
+      padding-bottom: 0.15rem;
+    }
+    .copy-btn {
+      min-height: 40px;
+      padding: 0.4rem 0.7rem;
+      background: transparent;
+      color: var(--paper);
+      border: 1px solid rgba(232, 184, 74, 0.55);
+      cursor: pointer;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .copy-btn:hover { background: rgba(232, 184, 74, 0.12); }
+    .work-count { margin: 1rem 0 0.8rem; color: var(--mute); font-size: 0.92rem; }
+    .grid-cards { display: grid; gap: 1.35rem 1.1rem; }
+    @media (min-width: 720px) { .grid-cards { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1040px) { .grid-cards { grid-template-columns: 1fr 1fr 1fr; } }
+    .card { min-width: 0; display: flex; flex-direction: column; }
+    .poster-btn {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #070708;
+      cursor: pointer;
+      color: inherit;
+    }
+    .stage {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #070708;
+      overflow: hidden;
+    }
+    .stage::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      z-index: 3;
+      pointer-events: none;
+      background:
+        linear-gradient(var(--gold), var(--gold)) left top / 12px 1px no-repeat,
+        linear-gradient(var(--gold), var(--gold)) left top / 1px 12px no-repeat,
+        linear-gradient(var(--gold), var(--gold)) right top / 12px 1px no-repeat,
+        linear-gradient(var(--gold), var(--gold)) right top / 1px 12px no-repeat,
+        linear-gradient(var(--gold), var(--gold)) left bottom / 12px 1px no-repeat,
+        linear-gradient(var(--gold), var(--gold)) left bottom / 1px 12px no-repeat,
+        linear-gradient(var(--gold), var(--gold)) right bottom / 12px 1px no-repeat,
+        linear-gradient(var(--gold), var(--gold)) right bottom / 1px 12px no-repeat;
+      opacity: 0.75;
+    }
+    .fit { position: absolute; inset: 0; }
+    .fit.is-portrait {
+      top: 0;
+      bottom: 0;
+      height: 100%;
+      width: auto;
+      aspect-ratio: 9 / 16;
+      left: 50%;
+      transform: translateX(-50%);
+      box-shadow: 0 0 0 1px rgba(232, 184, 74, 0.45);
+    }
+    .look { position: absolute; inset: 0; }
+    .poster-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .badge {
+      position: absolute;
+      z-index: 4;
+      top: 10px;
+      left: 10px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.62rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: rgba(11, 11, 12, 0.78);
+      color: var(--gold);
+      border: 1px solid rgba(232, 184, 74, 0.5);
+      padding: 0.28rem 0.4rem;
+    }
+    .play {
+      position: absolute;
+      z-index: 4;
+      left: 50%;
+      top: 50%;
+      width: 52px;
+      height: 52px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+      transition: transform 0.2s ease;
+    }
+    .play svg { width: 20px; height: 20px; margin-left: 2px; }
+    .poster-btn:hover .play, .poster-btn:focus-visible .play { transform: translate(-50%, -50%) scale(1.06); }
+    .card-body { padding: 0.8rem 0.1rem 0; }
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin: 0;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .card h3 { margin: 0.4rem 0 0.4rem; font-size: 1.22rem; }
+    .card .summary { color: var(--mute); font-size: 0.95rem; }
+    .look .burn { bottom: 11%; }
+    .look .burn .en { font-family: "Space Grotesk", sans-serif; font-size: 0.98rem; }
+    .look .burn .fa {
+      font-family: Vazirmatn, Tahoma, sans-serif;
+      font-size: 0.84rem;
+      margin-top: 0.2rem;
+    }
+    .look .burn.fa-lead .fa { font-size: 1.02rem; }
+    .look .burn.fa-lead .en { font-size: 0.75rem; margin-top: 0.18rem; }
+    .look-interview {
+      background:
+        radial-gradient(circle at 32% 40%, #2a221c 0 7%, transparent 7.4%),
+        radial-gradient(ellipse at 32% 82%, #1a1612 0 24%, transparent 24.6%),
+        linear-gradient(#E8B84A, #8a5a2c) 76% 18% / 18% 42% no-repeat,
+        radial-gradient(80% 80% at 70% 30%, #3a3128, #100e0c 72%);
+    }
+    .look-desk {
+      background:
+        radial-gradient(circle at 48% 36%, #2c241c 0 6.5%, transparent 6.9%),
+        radial-gradient(ellipse at 48% 60%, #1a1612 0 16%, transparent 16.6%),
+        linear-gradient(#3a332c, #3a332c) center bottom / 100% 22% no-repeat,
+        linear-gradient(#1c1814, #0e0c0b);
+    }
+    .look-wall {
+      background:
+        radial-gradient(circle at 28% 30%, #1a1714 0 6%, transparent 6.4%),
+        radial-gradient(ellipse at 28% 46%, #241e1a 0 13%, transparent 13.5%),
+        linear-gradient(180deg, #f4f0e8, #ddd6ca);
+    }
+    .look-night {
+      background:
+        radial-gradient(circle at 34% 40%, #151822 0 7%, transparent 7.4%),
+        radial-gradient(ellipse at 34% 76%, #0c0e14 0 22%, transparent 22.6%),
+        radial-gradient(circle at 76% 30%, rgba(232, 184, 74, 0.75) 0 2%, rgba(232, 184, 74, 0.16) 10%, transparent 20%),
+        linear-gradient(180deg, #151822, #07080c);
+    }
+    .look-amber {
+      background:
+        radial-gradient(circle at 50% 34%, rgba(232, 184, 74, 0.4), transparent 24%),
+        radial-gradient(circle at 50% 34%, #3a2a18 0 9%, transparent 9.6%),
+        radial-gradient(ellipse at 50% 62%, #24180f 0 16%, transparent 16.8%),
+        linear-gradient(180deg, #2a1c12, #0c0a09);
+    }
+    .look-highkey {
+      background:
+        radial-gradient(circle at 72% 28%, #1c1916 0 5.5%, transparent 5.9%),
+        radial-gradient(ellipse at 72% 42%, #2a241f 0 11%, transparent 11.5%),
+        linear-gradient(160deg, #f7f5f1, #e4ddd2);
+    }
+    .look-podcast {
+      background:
+        repeating-linear-gradient(90deg, transparent 0 6px, rgba(232, 184, 74, 0.8) 6px 8px, transparent 8px 14px) 64% 46% / 32% 14% no-repeat,
+        radial-gradient(circle at 30% 42%, #2a2118 0 8%, transparent 8.4%),
+        radial-gradient(ellipse at 30% 78%, #1a140f 0 22%, transparent 22.6%),
+        linear-gradient(#161310, #0c0b0a);
+    }
+    .empty {
+      border: 1px solid var(--line);
+      padding: 1.4rem 1rem;
+      color: var(--mute);
+    }
+    .compare {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      overflow: hidden;
+      touch-action: none;
+      user-select: none;
+      box-shadow: 0 0 0 1px rgba(232, 184, 74, 0.28);
+    }
+    .compare img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .compare .before { position: absolute; inset: 0; }
+    .handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--gold);
+      transform: translateX(-1px);
+      z-index: 3;
+      pointer-events: none;
+    }
+    .handle::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 36px;
+      height: 36px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background:
+        linear-gradient(var(--gold), var(--gold)) 11px 50% / 7px 2px no-repeat,
+        linear-gradient(var(--gold), var(--gold)) 18px 50% / 7px 2px no-repeat,
+        #0B0B0C;
+    }
+    .compare input[type="range"] {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+    }
+    .compare:focus-within { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .tag {
+      position: absolute;
+      z-index: 3;
+      top: 12px;
+      pointer-events: none;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: rgba(11, 11, 12, 0.72);
+      border: 1px solid rgba(245, 245, 242, 0.2);
+      padding: 0.28rem 0.45rem;
+    }
+    .tag.left { left: 12px; }
+    .tag.right { right: 12px; }
+    .tag.sample { left: 12px; bottom: 12px; top: auto; color: var(--gold); border-color: rgba(232, 184, 74, 0.5); }
+    .hint { margin-top: 0.7rem; color: var(--mute); font-size: 0.92rem; }
+    .steps, .why-grid, .price-grid { display: grid; gap: 0.9rem; }
+    @media (min-width: 800px) {
+      .steps { grid-template-columns: repeat(3, 1fr); }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 760px) {
+      .price-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .glass {
+      background: var(--glass);
+      border: 1px solid var(--line);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(16px);
+      padding: 1.15rem 1.05rem 1.25rem;
+    }
+    .step h3, .why-grid h3 { font-size: 1.28rem; margin: 0.45rem 0 0.4rem; }
+    .step p, .why-grid p { color: var(--mute); }
+    .step .icon, .why-grid .icon { width: 22px; height: 22px; color: var(--gold); }
+    .offer {
+      border: 1px solid rgba(232, 184, 74, 0.45);
+      border-left: 3px solid var(--gold);
+      padding: 0.9rem 1rem;
+      margin-bottom: 1rem;
+      background: rgba(232, 184, 74, 0.06);
+    }
+    .price-card.is-featured {
+      border-color: rgba(232, 184, 74, 0.7);
+      box-shadow: inset 0 0 0 1px rgba(232, 184, 74, 0.2);
+    }
+    .price {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 2.4rem;
+      letter-spacing: -0.04em;
+      margin: 0.2rem 0 0;
+    }
+    .price span, .pack { display: block; font-size: 0.92rem; letter-spacing: 0; color: var(--mute); font-family: Inter, sans-serif; }
+    .pack { margin-top: 0.15rem; color: var(--gold); }
+    .price-card ul { margin: 0.9rem 0 0; padding: 0; list-style: none; }
+    .price-card li {
+      position: relative;
+      padding-left: 0.9rem;
+      margin: 0.4rem 0;
+      color: var(--mute);
+      font-size: 0.95rem;
+    }
+    .price-card li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 6px;
+      height: 1px;
+      background: var(--gold);
+    }
+    .fine { margin-top: 1rem; color: var(--mute); font-size: 0.92rem; }
+    .end-cta { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; align-items: center; margin-top: 1.2rem; }
+    .about-grid { display: grid; gap: 1.5rem; align-items: start; }
+    @media (min-width: 860px) {
+      .about-grid { grid-template-columns: minmax(200px, 280px) minmax(0, 1fr); gap: 2.5rem; }
+    }
+    .portrait { width: min(100%, 260px); margin: 0; }
+    @media (min-width: 860px) { .portrait { width: auto; } }
+    .portrait-frame {
+      aspect-ratio: 4 / 5;
+      background: #141416;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 0 1px rgba(232, 184, 74, 0.32);
+    }
+    .portrait-frame .edge { height: 18px; background: #050506; box-shadow: inset 0 0 0 1px rgba(232, 184, 74, 0.35); }
+    .portrait-slot {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 1rem;
+      color: var(--mute);
+    }
+    .portrait-slot.has-photo { padding: 0; display: block; }
+    .portrait-slot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    figcaption { margin-top: 0.55rem; color: var(--mute); font-size: 0.88rem; }
+    .about-copy p + p { margin-top: 0.9rem; }
+    .faq details { border-top: 1px solid var(--line); }
+    .faq details:last-child { border-bottom: 1px solid var(--line); }
+    .faq summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 1.05rem 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      align-items: center;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.12rem;
+      letter-spacing: -0.02em;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--gold); font-size: 1.4rem; font-weight: 500; }
+    .faq details[open] summary::after { content: "–"; }
+    .faq details p { padding: 0 0 1.1rem; max-width: 68ch; color: var(--mute); }
+    .site-footer { padding: 0; }
+    .footer-inner { padding: 3.5rem 0 3rem; }
+    .footer-meta { margin-top: 1.6rem; color: var(--mute); font-size: 0.88rem; }
+    .footer-meta p + p { margin-top: 0.25rem; }
+    .noscript {
+      background: rgba(232, 184, 74, 0.1);
+      color: var(--paper);
+      padding: 0.8rem 0;
+      border-bottom: 1px solid rgba(232, 184, 74, 0.35);
+    }
+    dialog.lb {
+      border: 0;
+      padding: 0;
+      margin: 0;
+      background: transparent;
+    }
+    dialog.lb:not([open]) { display: none !important; }
+    dialog.lb[open] {
+      display: block;
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
+      overflow: auto;
+    }
+    dialog.lb::backdrop { background: rgba(5, 5, 6, 0.84); }
+    .lb-center {
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .lb-panel {
+      width: min(960px, 100%);
+      background: #121214;
+      border: 1px solid var(--line);
+      padding: 1rem 1rem 1.15rem;
+      position: relative;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+    }
+    dialog.lb.is-tall .lb-panel { width: min(420px, 100%); }
+    .lb-close {
+      position: absolute;
+      top: 0.55rem;
+      right: 0.55rem;
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      background: transparent;
+      color: var(--paper);
+      border: 1px solid var(--line);
+      cursor: pointer;
+    }
+    .lb-close svg { width: 18px; height: 18px; }
+    .lb-panel h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); padding-right: 2.5rem; margin: 0.15rem 0 0.75rem; }
+    .lb-media iframe, .lb-media video {
+      display: block;
+      width: 100%;
+      border: 0;
+      background: #000;
+      aspect-ratio: 16 / 9;
+    }
+    .lb-media.is-tall iframe, .lb-media.is-tall video { aspect-ratio: 9 / 16; max-height: 70vh; }
+    .slate {
+      min-height: 220px;
+      aspect-ratio: 16 / 9;
+      display: grid;
+      align-content: center;
+      justify-items: center;
+      text-align: center;
+      gap: 0.45rem;
+      padding: 1.5rem;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(232, 184, 74, 0.16), transparent 46%),
+        repeating-linear-gradient(90deg, transparent 0 12px, rgba(232, 184, 74, 0.16) 12px 13px) center 58% / 46% 8px no-repeat,
+        #0B0B0C;
+    }
+    .is-tall .slate { aspect-ratio: 9 / 16; min-height: 360px; }
+    .slate-h {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+      max-width: 16ch;
+    }
+    #lightbox-summary { margin-top: 0.85rem; color: var(--mute); }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .scene-light { animation: none; }
+      .demo-frame {
+        display: grid;
+        grid-template-columns: 1fr;
+        aspect-ratio: auto;
+        overflow: visible;
+        box-shadow: none;
+        gap: 0.6rem;
+        background: transparent;
+      }
+      .scene { position: relative; aspect-ratio: 16 / 9; box-shadow: 0 0 0 1px rgba(232, 184, 74, 0.28); }
+      .demo-frame .lb, .demo-tag { display: none; }
+      .play { transition: none; }
+    }
+    @media (prefers-reduced-motion: reduce) and (min-width: 800px) {
+      .demo-frame { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="shell nav">
+      <a class="wordmark" href="#top"><span class="bar" aria-hidden="true"></span>RastinTJ</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="sr-only">Menu</span>
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close" hidden></i>
+      </button>
+      <a class="btn btn-gold nav-cta" data-upwork="profile">Hire Me on Upwork</a>
+    </div>
+    <div id="mobile-menu" hidden>
+      <a href="#work">Work</a>
+      <a href="#compare">Compare</a>
+      <a href="#process">Process</a>
+      <a href="#why">Why Upwork</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a data-upwork="reviews">View my Upwork reviews</a>
+    </div>
+  </header>
+  <noscript>
+    <div class="noscript">
+      <p class="shell">JavaScript is off, so the project filter and video viewer will not run. The Upwork buttons on this page still work.</p>
+    </div>
+  </noscript>
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="filmbar" aria-hidden="true"></div>
+      <div class="shell hero-grid">
+        <div>
+          <!-- EDIT COPY: hero. The retention alternative is in the comment under the headline. -->
+          <p class="eyebrow">Fredericton, NB · English and Farsi · Remote</p>
+          <h1 id="hero-title">Captions that stay readable on any footage.</h1>
+          <!--
+            HERO ALTERNATIVE (retention). Swap the h1 and the paragraph if you want to test it.
+            h1: Cuts paced to keep people watching.
+            sub: RastinTJ recuts short videos for creators and small brands — hooks in the first second, beat-matched pacing, adaptive captions, and clean audio.
+          -->
+          <p class="sub">RastinTJ edits short videos for creators and small brands — adaptive black-and-white captions in English or Farsi, cinematic voice-over recuts, and clean audio.</p>
+          <div class="actions">
+            <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
+            <a class="btn btn-ghost" href="#work">See the work</a>
+          </div>
+          <div class="hero-links">
+            <button type="button" class="text-btn" id="showreel-btn" aria-haspopup="dialog">
+              <i data-lucide="play"></i> Play showreel
+            </button>
+            <a class="text-link" data-upwork="reviews">View my Upwork reviews <i data-lucide="arrow-up-right"></i></a>
+          </div>
+          <p class="ask"><a data-upwork="profile">Ask for a free 15-second caption sample on Upwork.</a></p>
+          <ul class="pills" id="trust">
+            <li>24–48h Turnaround</li>
+            <li>2 Revision Rounds</li>
+            <li>Premiere / After Effects / DaVinci / CapCut</li>
+          </ul>
+        </div>
+        <div>
+          <div class="demo-frame">
+            <div class="scene scene-dark">
+              <div class="window" aria-hidden="true">
+                <span class="bokeh b1"></span>
+                <span class="bokeh b2"></span>
+                <span class="bokeh b3"></span>
+              </div>
+              <div class="figure" aria-hidden="true">
+                <div class="head"><div class="hair"></div></div>
+                <div class="shoulders"></div>
+              </div>
+              <p class="burn">
+                <span class="en">The line stays readable.</span>
+                <span class="fa" lang="fa" dir="rtl">این خط خوانا می‌ماند.</span>
+              </p>
+              <span class="tc" aria-hidden="true">00:00:08:12</span>
+            </div>
+            <div class="scene scene-light">
+              <div class="figure" aria-hidden="true">
+                <div class="head"><div class="hair"></div></div>
+                <div class="shoulders"></div>
+              </div>
+              <p class="burn">
+                <span class="en">Even on a white wall.</span>
+                <span class="fa" lang="fa" dir="rtl">حتی روی دیوار روشن.</span>
+              </p>
+              <span class="tc" aria-hidden="true">00:00:11:04</span>
+            </div>
+            <div class="lb top" aria-hidden="true"></div>
+            <div class="lb bot" aria-hidden="true"></div>
+            <span class="demo-tag">Caption demo</span>
+          </div>
+          <p class="demo-note">White type on the dark frame. Black type on the light one. No box behind the words — including the Farsi line, set right to left.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDIT COPY: services -->
+    <section class="section" aria-labelledby="services-title" style="padding-top: 0">
+      <div class="shell">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">01 — Services</p>
+          <h2 id="services-title">What I cut.</h2>
+        </header>
+        <div class="service-grid">
+          <article>
+            <p class="num">01</p>
+            <h3>Adaptive captions</h3>
+            <p>Black or white, picked from the background, so a line stays readable on a night street or a white wall. Your font, set where it will not cover the face.</p>
+          </article>
+          <article>
+            <p class="num">02</p>
+            <h3>English and Farsi</h3>
+            <p>Persian captions run right to left, alone or beneath the English. The pair stays aligned, and the color still flips with the picture.</p>
+          </article>
+          <article>
+            <p class="num">03</p>
+            <h3>Cinematic recuts</h3>
+            <p>A voice-over or a script, cut against B-roll that matches what is being said. Cuts land on the voice. Wide shots can be reframed to 9:16, and shaky inserts steadied.</p>
+          </article>
+          <article>
+            <p class="num">04</p>
+            <h3>Clean audio</h3>
+            <p>The voice, cleaned and leveled for a phone at about -14 LUFS, plus a music bed only when the picture needs one.</p>
+          </article>
+        </div>
+        <p class="audience">For creators, coaches, voice actors, podcasters, and small brands posting Reels, TikToks, and Shorts.</p>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title" style="padding-top: 0">
+      <div class="shell">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">02 — Work</p>
+          <h2 id="work-title">Sample cuts.</h2>
+          <p class="lede">Spec pieces, labeled as sample projects. Each card is a slot for an unlisted video. The still is a stand-in. The two sentences are the problem and the cut.</p>
+        </header>
+        <div class="tabstrip" id="tabstrip" role="toolbar" aria-label="Filter sample projects"></div>
+        <div class="copy-row">
+          <p class="copy-label">Proposal link</p>
+          <p class="url" id="proposal-url"></p>
+          <button type="button" class="copy-btn" id="copy-active">Copy link to this category</button>
+        </div>
+        <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+        <p class="work-count" id="work-count" aria-live="polite"></p>
+        <div class="grid-cards" id="portfolio-grid"></div>
+        <p class="empty" id="work-empty" hidden>Nothing in this category yet. Add an item with this category in the portfolio array.</p>
+      </div>
+    </section>
+
+    <section class="section" id="compare" aria-labelledby="compare-title" style="padding-top: 0">
+      <div class="shell">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">03 — Compare</p>
+          <h2 id="compare-title">Raw vs final cut.</h2>
+          <p class="lede">Same frame. Drag from the flat take to the grade, the letterbox, and the caption. This pair is a marked sample until a real still is swapped in.</p>
+        </header>
+        <div class="compare" id="compare-stage">
+          <img id="compare-after" src="assets/final.svg" alt="Final cut sample, with English and Farsi captions" width="1600" height="900">
+          <div class="before" id="compare-before-clip" style="clip-path: inset(0 46% 0 0)">
+            <img id="compare-before" src="assets/raw.svg" alt="" width="1600" height="900">
+          </div>
+          <div class="handle" id="compare-handle" style="left: 54%"></div>
+          <span class="tag left">Raw</span>
+          <span class="tag right">Final cut</span>
+          <span class="tag sample" id="compare-flag">Sample</span>
+          <label class="sr-only" for="compare-range">Raw versus final cut</label>
+          <input id="compare-range" type="range" min="0" max="100" value="54">
+        </div>
+        <p class="hint">Drag the bar, or focus it and use the arrow keys.</p>
+      </div>
+    </section>
+
+    <!-- EDIT COPY: process -->
+    <section class="section" id="process" aria-labelledby="process-title" style="padding-top: 0">
+      <div class="shell">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">04 — Process</p>
+          <h2 id="process-title">The job, in three steps.</h2>
+        </header>
+        <div class="steps">
+          <article class="glass step">
+            <i data-lucide="folder-up" class="icon"></i>
+            <p class="num">01</p>
+            <h3>Send the footage</h3>
+            <p>Raw clips, the voice-over or script, and one style reference. A Google Drive or Frame.io link in the Upwork chat is enough.</p>
+          </article>
+          <article class="glass step">
+            <i data-lucide="clapperboard" class="icon"></i>
+            <p class="num">02</p>
+            <h3>First cut in 24–48h</h3>
+            <p><span data-turnaround>24–48h for captions</span>. A full edit arrives on the day we put in the Upwork contract — usually a few days, not a vague soon.</p>
+          </article>
+          <article class="glass step">
+            <i data-lucide="check" class="icon"></i>
+            <p class="num">03</p>
+            <h3>Revisions and delivery</h3>
+            <p>Edits include 2 revision rounds. Captions include 1 round of text fixes. The final file comes back through the same Drive or Frame.io link.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDIT COPY: why hire -->
+    <section class="section" id="why" aria-labelledby="why-title" style="padding-top: 0">
+      <div class="shell">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">05 — Upwork</p>
+          <h2 id="why-title">Why hire me on Upwork.</h2>
+          <p class="lede">I am at the start of this work. What I can promise is how the job is run, not a borrowed reputation.</p>
+        </header>
+        <div class="why-grid">
+          <article class="glass">
+            <i data-lucide="message-circle" class="icon"></i>
+            <h3>Replies that show up</h3>
+            <p>I answer Upwork messages quickly. You will not have to chase a yes, a question, or a date.</p>
+          </article>
+          <article class="glass">
+            <i data-lucide="calendar-check" class="icon"></i>
+            <h3>Dates I agree to</h3>
+            <p>The day in the contract is the day you get the file. If something changes, I say so before the deadline, not after.</p>
+          </article>
+          <article class="glass">
+            <i data-lucide="folder" class="icon"></i>
+            <h3>Files you can reopen</h3>
+            <p>The project comes back organized: labeled clips, a sequence you can find, and the export. Premiere, DaVinci, After Effects, or CapCut.</p>
+          </article>
+          <article class="glass">
+            <i data-lucide="shield-check" class="icon"></i>
+            <h3>The job stays on Upwork</h3>
+            <p>Price, rounds, and delivery are in the contract. Payment and the review stay on Upwork too. I don’t pull the work off the platform.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-title" style="padding-top: 0">
+      <div class="shell">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">06 — Pricing</p>
+          <h2 id="pricing-title">Straightforward packages.</h2>
+          <p class="lede">USD, listed so a job can be scoped before you message. The number in the Upwork contract is the number you pay.</p>
+        </header>
+        <p class="offer" id="launch-offer">Launch offer: the first 3 clients get 20% off any package, in exchange for an honest Upwork review.</p>
+        <div class="price-grid" id="pricing-grid"></div>
+        <p class="fine">Prices in USD. A Reel that needs a recut, captions, and a clean voice is quoted on Upwork before I start. Farsi or bilingual captions are +$5 on the captions package.</p>
+        <div class="end-cta">
+          <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
+          <a class="text-link" data-upwork="reviews">View my Upwork reviews <i data-lucide="arrow-up-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDIT COPY: about. Keep the first paragraph as the honest bio. -->
+    <section class="section" id="about" aria-labelledby="about-title" style="padding-top: 0">
+      <div class="shell about-grid">
+        <figure class="portrait">
+          <div class="portrait-frame">
+            <div class="edge" aria-hidden="true"></div>
+            <div class="portrait-slot" id="portrait-slot">
+              <div>
+                <p class="eyebrow">Photo</p>
+                <p>A portrait will sit here.</p>
+              </div>
+            </div>
+            <div class="edge" aria-hidden="true"></div>
+          </div>
+          <figcaption>Rastin · Fredericton, NB</figcaption>
+        </figure>
+        <div class="about-copy">
+          <p class="eyebrow">07 — About</p>
+          <h2 id="about-title">A new editor.</h2>
+          <p>I'm Rastin, a video editor at the start of my career. I'm building my portfolio one video at a time. I work in English and Farsi, I answer messages quickly, I fix what you flag, and I'd like to cut your next video.</p>
+          <p class="muted">I'm based in Fredericton, New Brunswick, and I work remotely with English-speaking clients. I cut in Premiere Pro, After Effects, DaVinci Resolve, and CapCut.</p>
+          <div class="end-cta">
+            <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDIT COPY: FAQ answers. The turnaround phrase is filled from SITE.turnaround. -->
+    <section class="section" id="faq" aria-labelledby="faq-title" style="padding-top: 0">
+      <div class="shell">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">08 — FAQ</p>
+          <h2 id="faq-title">Before you hire.</h2>
+        </header>
+        <div class="faq">
+          <details open>
+            <summary>How fast is the turnaround?</summary>
+            <p><span data-turnaround>24–48h for captions</span>. Short-form edits and cinematic recuts usually take a few days, depending on the length and how many clips you send. The date is written into the Upwork contract before I start.</p>
+          </details>
+          <details>
+            <summary>How do revisions work?</summary>
+            <p>Edits include 2 revision rounds. Captions include 1 round of text fixes — wording, spelling, and line breaks. Send a round as one set of notes. If we need more than that, it is a new milestone on Upwork, agreed before I start.</p>
+          </details>
+          <details>
+            <summary>Can you caption in Farsi?</summary>
+            <p>Yes. I work in English and Farsi. Persian captions are set right to left, on their own or with the English. Adaptive black and white is included with captions. Farsi or a bilingual pair is +$5 on the captions package.</p>
+          </details>
+          <details>
+            <summary>Can you use clips from movies?</summary>
+            <p>Clips from commercial films and TV shows are copyrighted. Send footage you have the rights to. When a shot needs to be licensed, I use what you supply or a royalty-free clip, and I flag the risk before I cut anything that looks like a problem.</p>
+          </details>
+          <details>
+            <summary>What should I send?</summary>
+            <p>The raw clips, the voice-over or the script, and one video that shows the style you want. A Google Drive or Frame.io link is enough. Tell me the platform — Reel, TikTok, or YouTube Short — and if any line has to be exact.</p>
+          </details>
+          <details>
+            <summary>How do I pay?</summary>
+            <p>Through Upwork. The price, the rounds, and the delivery date go in the contract before I start. I don’t take payment off Upwork.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="hire">
+    <div class="filmbar" aria-hidden="true"></div>
+    <div class="shell footer-inner">
+      <p class="eyebrow">Upwork</p>
+      <h2>Hire me for the next cut.</h2>
+      <p class="muted measure" style="margin-top: 0.8rem">Ask for a free 15-second caption sample with your message. I’ll cut it from footage you have the rights to.</p>
+      <div class="end-cta">
+        <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
+        <a class="text-link" data-upwork="reviews">View my Upwork reviews <i data-lucide="arrow-up-right"></i></a>
+      </div>
+      <div class="footer-meta">
+        <p>Fredericton, NB, Canada · Remote · English-speaking clients</p>
+        <p>© 2026 RastinTJ</p>
+      </div>
+    </div>
+    <div class="filmbar" aria-hidden="true"></div>
+  </footer>
+
+  <dialog class="lb" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lb-center">
+      <div class="lb-panel">
+        <button type="button" class="lb-close" data-close aria-label="Close"><i data-lucide="x"></i></button>
+        <p class="eyebrow" id="lightbox-kicker">Sample project</p>
+        <h2 id="lightbox-title"></h2>
+        <div id="lightbox-stage"></div>
+        <p id="lightbox-summary"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script>
+    /**
+     * SITE is the config. Edit this object.
+     * Proposal links (your live domain replaces the host automatically when you press Copy):
+     *   ?category=youtube
+     *   ?category=shorts
+     *   ?category=ads
+     *   ?category=podcasts
+     *   ?category=captions
+     * ?filter= does the same thing.
+     *
+     * Portfolio fields:
+     *   title, category (youtube|shorts|ads|podcasts|captions), aspect ("16:9" or "9:16"),
+     *   provider ("youtube"|"vimeo"|"file"), videoId (id or full URL), src (mp4 path when provider is file),
+     *   poster (optional image), look (interview|desk|wall|night|amber|highkey|podcast),
+     *   tone ("dark" = white type, "light" = black type), caption, captionFa, faLead, summary (two sentences), sample
+     */
+    const SITE = {
+      siteUrl: "https://rastintj.github.io",
+      upworkProfileUrl: "https://www.upwork.com/freelancers/~REPLACE_ME",
+      upworkReviewsUrl: "https://www.upwork.com/freelancers/~REPLACE_ME",
+      showreel: {
+        provider: "youtube",
+        id: "YOUR_SHOWREEL_ID"
+      },
+      turnaround: "24–48h for captions",
+      trust: [
+        "24–48h Turnaround",
+        "2 Revision Rounds",
+        "Premiere / After Effects / DaVinci / CapCut"
+      ],
+      portrait: "",
+      compare: {
+        before: "assets/raw.svg",
+        after: "assets/final.svg",
+        sample: true
+      },
+      launchOffer: "Launch offer: the first 3 clients get 20% off any package, in exchange for an honest Upwork review.",
+      pricing: [
+        {
+          name: "Captions",
+          price: "$15",
+          unit: "per video",
+          pack: "or 5 for $60",
+          featured: true,
+          points: [
+            "Adaptive black and white, included",
+            "Your font, placed off the face",
+            "English included",
+            "Farsi or bilingual, +$5",
+            "1 round of text fixes"
+          ]
+        },
+        {
+          name: "Clean audio",
+          price: "$25",
+          unit: "per video",
+          pack: "",
+          featured: false,
+          points: [
+            "Voice cleanup",
+            "Leveled for social, around -14 LUFS",
+            "A music bed only when it helps",
+            "Up to 3 minutes",
+            "1 round of mix notes"
+          ]
+        },
+        {
+          name: "Short-form edit",
+          price: "$45",
+          unit: "per video",
+          pack: "",
+          featured: false,
+          points: [
+            "Hook, pacing, and the cuts that hold",
+            "A thumbnail frame from the edit",
+            "Up to 60 seconds",
+            "2 revision rounds included",
+            "Captions and audio quoted on top if you need them"
+          ]
+        },
+        {
+          name: "Cinematic recut",
+          price: "$85",
+          unit: "per video",
+          pack: "",
+          featured: false,
+          points: [
+            "Voice-over cut to matching B-roll",
+            "Beat-matched cuts",
+            "9:16 reframing and stabilization",
+            "Up to 90 seconds",
+            "2 revision rounds included"
+          ]
+        }
+      ],
+      portfolio: [
+        {
+          title: "Talking head, hook first",
+          category: "youtube",
+          aspect: "16:9",
+          provider: "youtube",
+          videoId: "REPLACE_YT_01",
+          src: "",
+          poster: "",
+          look: "interview",
+          tone: "dark",
+          caption: "The point, first.",
+          captionFa: "",
+          summary: "The useful line was buried under a long hello, so the open had nothing to hold. This sample leads with that line, then lets the rest of the answer play at a pace you can follow.",
+          sample: true
+        },
+        {
+          title: "Answer, tightened",
+          category: "youtube",
+          aspect: "16:9",
+          provider: "youtube",
+          videoId: "REPLACE_YT_02",
+          src: "",
+          poster: "",
+          look: "desk",
+          tone: "dark",
+          caption: "Keep the answer.",
+          captionFa: "",
+          summary: "A long answer looped through three asides and lost the point. This sample keeps the point, drops the loops, and leaves the face clear of a caption box.",
+          sample: true
+        },
+        {
+          title: "Reel, dead air removed",
+          category: "shorts",
+          aspect: "9:16",
+          provider: "youtube",
+          videoId: "REPLACE_YT_03",
+          src: "",
+          poster: "",
+          look: "wall",
+          tone: "light",
+          caption: "Cut the pause.",
+          captionFa: "",
+          summary: "The take was right, and so were the pauses that made it feel slow. This sample trims the dead air and flips the caption to black when the wall goes bright.",
+          sample: true
+        },
+        {
+          title: "Interview, framed vertical",
+          category: "shorts",
+          aspect: "9:16",
+          provider: "youtube",
+          videoId: "REPLACE_YT_04",
+          src: "",
+          poster: "",
+          look: "night",
+          tone: "dark",
+          caption: "Hold the face.",
+          captionFa: "",
+          summary: "A horizontal interview had to live as a Reel without cutting the face in half. This sample reframes it to 9:16 and keeps the caption inside the safe area.",
+          sample: true
+        },
+        {
+          title: "Hook in the first second",
+          category: "shorts",
+          aspect: "9:16",
+          provider: "youtube",
+          videoId: "REPLACE_YT_05",
+          src: "",
+          poster: "",
+          look: "amber",
+          tone: "dark",
+          caption: "Open on the line.",
+          captionFa: "",
+          summary: "The first second was a logo and a hello, which is where people leave. This sample opens on the line, then the face, with the caption clear of the edges.",
+          sample: true
+        },
+        {
+          title: "Product spot, beat-matched",
+          category: "ads",
+          aspect: "16:9",
+          provider: "youtube",
+          videoId: "REPLACE_YT_06",
+          src: "",
+          poster: "",
+          look: "amber",
+          tone: "dark",
+          caption: "Show it once.",
+          captionFa: "",
+          summary: "The voice-over and the product shots were moving at two different speeds. This sample cuts the B-roll to the voice and lands on the offer while it is still being said.",
+          sample: true
+        },
+        {
+          title: "Offer, said once",
+          category: "ads",
+          aspect: "9:16",
+          provider: "youtube",
+          videoId: "REPLACE_YT_07",
+          src: "",
+          poster: "",
+          look: "highkey",
+          tone: "light",
+          caption: "The offer, clearly.",
+          captionFa: "",
+          summary: "The offer was said three times and shown badly once. This sample says it once, shows the product, and keeps the type readable on top of it.",
+          sample: true
+        },
+        {
+          title: "Podcast clip, voice forward",
+          category: "podcasts",
+          aspect: "16:9",
+          provider: "youtube",
+          videoId: "REPLACE_YT_08",
+          src: "",
+          poster: "",
+          look: "podcast",
+          tone: "dark",
+          caption: "Make the voice clean.",
+          captionFa: "",
+          summary: "The idea was clear and the room tone was not. This sample cleans the voice, levels it for a phone, and captions the line worth quoting.",
+          sample: true
+        },
+        {
+          title: "Explainer, voice and picture",
+          category: "podcasts",
+          aspect: "16:9",
+          provider: "youtube",
+          videoId: "REPLACE_YT_09",
+          src: "",
+          poster: "",
+          look: "desk",
+          tone: "dark",
+          caption: "Match the picture.",
+          captionFa: "",
+          summary: "The script named things the pictures never showed. This sample pairs the voice-over with matching B-roll, on the beat, and steadies a shaky insert.",
+          sample: true
+        },
+        {
+          title: "Farsi captions, right to left",
+          category: "captions",
+          aspect: "9:16",
+          provider: "youtube",
+          videoId: "REPLACE_YT_10",
+          src: "",
+          poster: "",
+          look: "night",
+          tone: "dark",
+          caption: "Readable.",
+          captionFa: "این خط خوانا می‌ماند.",
+          faLead: true,
+          summary: "The voice is Persian, and a left-to-right caption would have fought the language. This sample sets Farsi right to left and flips the color when the background changes.",
+          sample: true
+        },
+        {
+          title: "English and Farsi, one frame",
+          category: "captions",
+          aspect: "16:9",
+          provider: "youtube",
+          videoId: "REPLACE_YT_11",
+          src: "",
+          poster: "",
+          look: "wall",
+          tone: "light",
+          caption: "Both languages.",
+          captionFa: "هر دو زبان، خوانا.",
+          summary: "One video needed English and Farsi, and a caption box would have covered the face. This sample stacks both languages and switches them between black and white.",
+          sample: true
+        }
+      ]
+    };
+
+    const CATEGORIES = [
+      { id: "all", label: "All" },
+      { id: "youtube", label: "YouTube & Talking Head" },
+      { id: "shorts", label: "Short-Form (9:16)" },
+      { id: "ads", label: "Ads & Commercials" },
+      { id: "podcasts", label: "Podcasts & Explainers" },
+      { id: "captions", label: "Captions" }
+    ];
+    const CATEGORY_SHORT = {
+      youtube: "YouTube",
+      shorts: "Short-form",
+      ads: "Ads",
+      podcasts: "Podcasts",
+      captions: "Captions"
+    };
+    const CATEGORY_ALIASES = {
+      all: "all",
+      youtube: "youtube",
+      "talking-head": "youtube",
+      talkinghead: "youtube",
+      shorts: "shorts",
+      short: "shorts",
+      "short-form": "shorts",
+      shortform: "shorts",
+      reels: "shorts",
+      tiktok: "shorts",
+      ads: "ads",
+      ad: "ads",
+      commercial: "ads",
+      commercials: "ads",
+      podcasts: "podcasts",
+      podcast: "podcasts",
+      explainer: "podcasts",
+      explainers: "podcasts",
+      captions: "captions",
+      caption: "captions",
+      farsi: "captions"
+    };
+    const LOOKS = new Set(["interview", "desk", "wall", "night", "amber", "highkey", "podcast"]);
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let lastFocus = null;
+    let compareHint = null;
+
+    function safeHttp(url) {
+      const value = String(url || "").trim();
+      if (/^https:\/\//i.test(value)) return value;
+      return "https://www.upwork.com/freelancers/~REPLACE_ME";
+    }
+
+    function isPortrait(aspect) {
+      return String(aspect || "").replace(/\s/g, "").startsWith("9");
+    }
+
+    function categoryName(id) {
+      const found = CATEGORIES.find((item) => item.id === id);
+      return found ? found.label : id;
+    }
+
+    function publicUrl(id) {
+      const url = new URL(location.href);
+      url.search = "";
+      url.hash = id === "all" ? "" : "work";
+      if (id !== "all") url.searchParams.set("category", id);
+      return url.toString();
+    }
+
+    function writeUrl(id) {
+      const url = new URL(location.href);
+      url.searchParams.delete("filter");
+      if (id === "all") url.searchParams.delete("category");
+      else url.searchParams.set("category", id);
+      history.replaceState(null, "", url);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise((resolve, reject) => {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.select();
+        try {
+          document.execCommand("copy") ? resolve() : reject(new Error("copy"));
+        } catch (error) {
+          reject(error);
+        }
+        area.remove();
+      });
+    }
+
+    function copyLink(url, button) {
+      const status = document.getElementById("copy-status");
+      copyText(url).then(() => {
+        status.textContent = "Copied the category link.";
+        if (button.id === "copy-active") {
+          button.textContent = "Copied";
+          window.setTimeout(() => {
+            button.textContent = "Copy link to this category";
+          }, 1600);
+        } else {
+          const label = button.dataset.label || button.getAttribute("aria-label");
+          button.dataset.label = label;
+          button.classList.add("is-copied");
+          button.setAttribute("aria-label", "Copied");
+          window.setTimeout(() => {
+            button.classList.remove("is-copied");
+            button.setAttribute("aria-label", button.dataset.label);
+          }, 1600);
+        }
+      }).catch(() => {
+        status.textContent = "Could not copy automatically. The proposal link is selected — press Ctrl or Command and C.";
+        const node = document.getElementById("proposal-url");
+        const range = document.createRange();
+        range.selectNodeContents(node);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+      });
+    }
+
+    function applyConfig() {
+      document.querySelectorAll("[data-upwork]").forEach((link) => {
+        const which = link.getAttribute("data-upwork");
+        link.href = safeHttp(which === "reviews" ? SITE.upworkReviewsUrl : SITE.upworkProfileUrl);
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      });
+      document.querySelectorAll("[data-turnaround]").forEach((node) => {
+        node.textContent = SITE.turnaround;
+      });
+      const trust = document.getElementById("trust");
+      trust.replaceChildren();
+      SITE.trust.forEach((text) => {
+        const li = document.createElement("li");
+        li.textContent = text;
+        trust.append(li);
+      });
+      const offer = document.getElementById("launch-offer");
+      if (offer) offer.textContent = SITE.launchOffer;
+      const before = document.getElementById("compare-before");
+      const after = document.getElementById("compare-after");
+      if (SITE.compare.before) before.src = SITE.compare.before;
+      if (SITE.compare.after) after.src = SITE.compare.after;
+      const flag = document.getElementById("compare-flag");
+      if (flag) flag.hidden = SITE.compare.sample === false;
+      if (SITE.portrait) {
+        const slot = document.getElementById("portrait-slot");
+        slot.classList.add("has-photo");
+        slot.replaceChildren();
+        const img = document.createElement("img");
+        img.src = SITE.portrait;
+        img.alt = "Portrait of Rastin";
+        slot.append(img);
+      }
+      if (SITE.siteUrl && !SITE.siteUrl.includes("YOUR_USERNAME")) {
+        const base = SITE.siteUrl.replace(/\/$/, "");
+        const canon = document.querySelector('link[rel="canonical"]');
+        if (canon) canon.href = base + "/";
+        const set = (selector, value) => {
+          const el = document.querySelector(selector);
+          if (el) el.setAttribute("content", value);
+        };
+        set('meta[property="og:url"]', base + "/");
+        set('meta[property="og:image"]', base + "/assets/og.png");
+        set('meta[name="twitter:image"]', base + "/assets/og.png");
+      }
+    }
+
+    function renderPricing() {
+      const root = document.getElementById("pricing-grid");
+      root.replaceChildren();
+      SITE.pricing.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "glass price-card" + (item.featured ? " is-featured" : "");
+        if (item.featured) {
+          const kicker = document.createElement("p");
+          kicker.className = "eyebrow";
+          kicker.textContent = "Entry point";
+          card.append(kicker);
+        }
+        const title = document.createElement("h3");
+        title.textContent = item.name;
+        const price = document.createElement("p");
+        price.className = "price";
+        price.append(document.createTextNode(item.price));
+        const unit = document.createElement("span");
+        unit.textContent = item.unit;
+        price.append(unit);
+        card.append(title, price);
+        if (item.pack) {
+          const pack = document.createElement("p");
+          pack.className = "pack";
+          pack.textContent = item.pack;
+          card.append(pack);
+        }
+        const list = document.createElement("ul");
+        item.points.forEach((point) => {
+          const li = document.createElement("li");
+          li.textContent = point;
+          list.append(li);
+        });
+        card.append(list);
+        root.append(card);
+      });
+    }
+
+    function burnLine(item) {
+      if (!item.caption && !item.captionFa) return null;
+      const burn = document.createElement("p");
+      burn.className = "burn" + (item.faLead ? " fa-lead" : "");
+      const addFa = () => {
+        if (!item.captionFa) return;
+        const fa = document.createElement("span");
+        fa.className = "fa";
+        fa.lang = "fa";
+        fa.dir = "rtl";
+        fa.textContent = item.captionFa;
+        burn.append(fa);
+      };
+      const addEn = () => {
+        if (!item.caption) return;
+        const en = document.createElement("span");
+        en.className = "en";
+        en.textContent = item.caption;
+        burn.append(en);
+      };
+      if (item.faLead) {
+        addFa();
+        addEn();
+      } else {
+        addEn();
+        addFa();
+      }
+      return burn;
+    }
+
+    function renderPortfolio() {
+      const grid = document.getElementById("portfolio-grid");
+      grid.replaceChildren();
+      SITE.portfolio.forEach((item) => {
+        const article = document.createElement("article");
+        article.className = "card";
+        article.dataset.item = "true";
+        article.dataset.category = item.category;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "poster-btn";
+        button.setAttribute("aria-label", "Play sample: " + item.title);
+        button.addEventListener("click", () => openLightbox(item));
+        const stage = document.createElement("div");
+        stage.className = "stage";
+        if (item.poster) {
+          const img = document.createElement("img");
+          img.className = "poster-img";
+          img.src = item.poster;
+          img.alt = "";
+          img.loading = "lazy";
+          stage.append(img);
+          if (item.sample !== false) {
+            const badge = document.createElement("span");
+            badge.className = "badge";
+            badge.textContent = "Sample project";
+            stage.append(badge);
+          }
+        } else {
+          const fit = document.createElement("div");
+          fit.className = "fit" + (isPortrait(item.aspect) ? " is-portrait" : "");
+          const look = document.createElement("div");
+          const name = LOOKS.has(item.look) ? item.look : "interview";
+          look.className = "look look-" + name + " tone-" + (item.tone === "light" ? "light" : "dark");
+          if (item.sample !== false) {
+            const badge = document.createElement("span");
+            badge.className = "badge";
+            badge.textContent = "Sample project";
+            look.append(badge);
+          }
+          const line = burnLine(item);
+          if (line) look.append(line);
+          fit.append(look);
+          stage.append(fit);
+        }
+        const play = document.createElement("span");
+        play.className = "play";
+        play.setAttribute("aria-hidden", "true");
+        const icon = document.createElement("i");
+        icon.dataset.lucide = "play";
+        play.append(icon);
+        stage.append(play);
+        button.append(stage);
+        const body = document.createElement("div");
+        body.className = "card-body";
+        const meta = document.createElement("p");
+        meta.className = "card-meta";
+        const cat = document.createElement("span");
+        cat.textContent = CATEGORY_SHORT[item.category] || item.category;
+        const aspect = document.createElement("span");
+        aspect.textContent = item.aspect;
+        meta.append(cat, aspect);
+        const title = document.createElement("h3");
+        title.textContent = item.title;
+        const summary = document.createElement("p");
+        summary.className = "summary";
+        summary.textContent = item.summary;
+        body.append(meta, title, summary);
+        article.append(button, body);
+        grid.append(article);
+      });
+    }
+
+    function parseVideo(item) {
+      const raw = String(item.videoId || item.src || "").trim();
+      const youtube = raw.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+      if (youtube) return { provider: "youtube", id: youtube[1], src: "" };
+      const vimeo = raw.match(/vimeo\.com\/(?:video\/)?(\d{6,12})/);
+      if (vimeo) return { provider: "vimeo", id: vimeo[1], src: "" };
+      if (item.provider === "file" || /\.(mp4|webm|mov)(\?|#|$)/i.test(raw)) {
+        return { provider: "file", id: "", src: item.src || raw };
+      }
+      if (item.provider === "vimeo") return { provider: "vimeo", id: raw, src: "" };
+      return { provider: item.provider || "youtube", id: raw, src: item.src || "" };
+    }
+
+    function mountMedia(item) {
+      const stage = document.getElementById("lightbox-stage");
+      stage.replaceChildren();
+      const parsed = parseVideo(item);
+      const tall = isPortrait(item.aspect);
+      const wrap = document.createElement("div");
+      wrap.className = "lb-media" + (tall ? " is-tall" : " is-wide");
+      const autoplay = reduceMotion ? "0" : "1";
+      let framed = false;
+      if (parsed.provider === "youtube" && /^[A-Za-z0-9_-]{11}$/.test(parsed.id)) {
+        const frame = document.createElement("iframe");
+        frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(parsed.id) + "?rel=0&modestbranding=1&autoplay=" + autoplay;
+        frame.title = item.title || "Video";
+        frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        wrap.append(frame);
+        framed = true;
+      } else if (parsed.provider === "vimeo" && /^\d{6,12}$/.test(parsed.id)) {
+        const frame = document.createElement("iframe");
+        frame.src = "https://player.vimeo.com/video/" + encodeURIComponent(parsed.id) + "?autoplay=" + autoplay;
+        frame.title = item.title || "Video";
+        frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        frame.allowFullscreen = true;
+        wrap.append(frame);
+        framed = true;
+      } else if (parsed.provider === "file" && parsed.src) {
+        const video = document.createElement("video");
+        video.controls = true;
+        video.playsInline = true;
+        video.src = parsed.src;
+        if (item.poster) video.poster = item.poster;
+        wrap.append(video);
+        framed = true;
+      }
+      if (!framed) {
+        const slate = document.createElement("div");
+        slate.className = "slate";
+        const kicker = document.createElement("p");
+        kicker.className = "eyebrow";
+        kicker.textContent = item.kicker || "Sample project";
+        const heading = document.createElement("p");
+        heading.className = "slate-h";
+        heading.textContent = item.slateTitle || "Video not in this slot yet.";
+        slate.append(kicker, heading);
+        wrap.append(slate);
+      }
+      stage.append(wrap);
+      document.getElementById("lightbox").classList.toggle("is-tall", tall);
+    }
+
+    function openLightbox(item) {
+      lastFocus = document.activeElement;
+      document.getElementById("lightbox-kicker").textContent = item.kicker || "Sample project";
+      document.getElementById("lightbox-title").textContent = item.title || "Video";
+      document.getElementById("lightbox-summary").textContent = item.summary || "";
+      mountMedia(item);
+      const dialog = document.getElementById("lightbox");
+      if (!dialog.open) dialog.showModal();
+      const close = dialog.querySelector("[data-close]");
+      if (close) close.focus();
+    }
+
+    function selectCategory(id, options) {
+      const opts = options || {};
+      document.querySelectorAll("[data-item]").forEach((card) => {
+        card.hidden = id !== "all" && card.dataset.category !== id;
+      });
+      document.querySelectorAll(".tab").forEach((tab) => {
+        const on = tab.dataset.category === id;
+        tab.setAttribute("aria-pressed", on ? "true" : "false");
+        tab.tabIndex = on ? 0 : -1;
+      });
+      const visible = [...document.querySelectorAll("[data-item]")].filter((card) => !card.hidden).length;
+      const label = categoryName(id);
+      const count = document.getElementById("work-count");
+      const noun = visible === 1 ? "1 sample slot" : visible + " sample slots";
+      count.textContent = id === "all" ? noun : noun + " · " + label;
+      document.getElementById("work-empty").hidden = visible !== 0;
+      const url = publicUrl(id);
+      document.getElementById("proposal-url").textContent = url;
+      const copy = document.getElementById("copy-active");
+      copy.dataset.url = url;
+      copy.setAttribute("aria-label", id === "all" ? "Copy link to all work" : "Copy link to " + label);
+      if (opts.updateUrl) writeUrl(id);
+      const activeTab = document.querySelector('.tab[aria-pressed="true"]');
+      const strip = document.getElementById("tabstrip");
+      if (activeTab && strip) {
+        const left = activeTab.parentElement.offsetLeft - (strip.clientWidth - activeTab.parentElement.offsetWidth) / 2;
+        strip.scrollTo({ left: Math.max(0, left) });
+      }
+      if (opts.scroll) {
+        document.getElementById("work").scrollIntoView({ block: "start", behavior: reduceMotion ? "auto" : "smooth" });
+      }
+    }
+
+    function renderTabs() {
+      const strip = document.getElementById("tabstrip");
+      strip.replaceChildren();
+      const tabs = [];
+      CATEGORIES.forEach((cat, index) => {
+        const unit = document.createElement("div");
+        unit.className = "tab-unit";
+        const tab = document.createElement("button");
+        tab.type = "button";
+        tab.className = "tab";
+        tab.dataset.category = cat.id;
+        tab.id = "tab-" + cat.id;
+        tab.textContent = cat.label;
+        tab.setAttribute("aria-pressed", "false");
+        tab.tabIndex = -1;
+        tab.addEventListener("click", () => selectCategory(cat.id, { updateUrl: true }));
+        const copy = document.createElement("button");
+        copy.type = "button";
+        copy.className = "tab-copy";
+        const copyLabel = cat.id === "all" ? "Copy link to all work" : "Copy link to " + cat.label;
+        copy.setAttribute("aria-label", copyLabel);
+        copy.dataset.label = copyLabel;
+        const icon = document.createElement("i");
+        icon.dataset.lucide = "link";
+        copy.append(icon);
+        copy.addEventListener("click", () => copyLink(publicUrl(cat.id), copy));
+        unit.append(tab, copy);
+        strip.append(unit);
+        tabs.push(tab);
+        tab.addEventListener("keydown", (event) => {
+          if (!["ArrowRight", "ArrowLeft", "Home", "End"].includes(event.key)) return;
+          event.preventDefault();
+          let next = index;
+          if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+          if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+          if (event.key === "Home") next = 0;
+          if (event.key === "End") next = tabs.length - 1;
+          const target = document.querySelectorAll(".tab")[next];
+          target.focus();
+          selectCategory(target.dataset.category, { updateUrl: true });
+        });
+      });
+    }
+
+    function setCompare(pos) {
+      const value = Math.max(0, Math.min(100, Number(pos)));
+      document.getElementById("compare-before-clip").style.clipPath = "inset(0 " + (100 - value) + "% 0 0)";
+      document.getElementById("compare-handle").style.left = value + "%";
+      const range = document.getElementById("compare-range");
+      range.value = String(Math.round(value));
+      range.setAttribute("aria-valuetext", "Raw " + Math.round(value) + " percent, final cut " + Math.round(100 - value) + " percent");
+    }
+
+    function initCompare() {
+      const range = document.getElementById("compare-range");
+      setCompare(range.value);
+      range.addEventListener("input", () => {
+        if (compareHint) compareHint.kill();
+        setCompare(range.value);
+      });
+    }
+
+    function initMenu() {
+      const button = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+      const setOpen = (open) => {
+        button.setAttribute("aria-expanded", open ? "true" : "false");
+        menu.hidden = !open;
+        button.querySelector(".icon-menu").hidden = open;
+        button.querySelector(".icon-close").hidden = !open;
+      };
+      button.addEventListener("click", () => setOpen(button.getAttribute("aria-expanded") !== "true"));
+      menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setOpen(false)));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") setOpen(false);
+      });
+    }
+
+    function initLightbox() {
+      const dialog = document.getElementById("lightbox");
+      dialog.querySelector("[data-close]").addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => {
+        const panel = dialog.querySelector(".lb-panel");
+        if (!panel.contains(event.target)) dialog.close();
+      });
+      dialog.addEventListener("close", () => {
+        document.getElementById("lightbox-stage").replaceChildren();
+        if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+      });
+      document.getElementById("showreel-btn").addEventListener("click", () => {
+        openLightbox({
+          title: "Showreel",
+          kicker: "Showreel",
+          summary: "Captions, voice-over recuts, and clean audio.",
+          provider: SITE.showreel.provider,
+          videoId: SITE.showreel.id,
+          aspect: "16:9",
+          slateTitle: "Showreel not uploaded yet."
+        });
+      });
+    }
+
+    function initMotion() {
+      if (reduceMotion || !window.gsap || !window.ScrollTrigger) return;
+      gsap.registerPlugin(ScrollTrigger);
+      gsap.utils.toArray("[data-reveal]").forEach((el) => {
+        gsap.from(el, {
+          y: 18,
+          duration: 0.7,
+          ease: "power2.out",
+          clearProps: "transform",
+          immediateRender: false,
+          scrollTrigger: { trigger: el, start: "top 88%", once: true }
+        });
+      });
+      const state = { pos: 72 };
+      compareHint = gsap.to(state, {
+        pos: 46,
+        duration: 1.2,
+        ease: "power2.inOut",
+        scrollTrigger: { trigger: "#compare", start: "top 75%", once: true },
+        onUpdate: () => setCompare(state.pos)
+      });
+    }
+
+    applyConfig();
+    renderPricing();
+    renderTabs();
+    renderPortfolio();
+    initCompare();
+    initMenu();
+    initLightbox();
+    document.getElementById("copy-active").addEventListener("click", (event) => {
+      copyLink(event.currentTarget.dataset.url || publicUrl("all"), event.currentTarget);
+    });
+    const params = new URLSearchParams(location.search);
+    const requested = (params.get("category") || params.get("filter") || "all").toLowerCase().trim();
+    const known = Object.prototype.hasOwnProperty.call(CATEGORY_ALIASES, requested);
+    const initial = known ? CATEGORY_ALIASES[requested] : "all";
+    selectCategory(initial, {
+      updateUrl: true,
+      scroll: known && initial !== "all" && (params.has("category") || params.has("filter"))
+    });
+    if (window.lucide) lucide.createIcons();
+    try { initMotion(); } catch (error) { /* motion is optional */ }
+  </script>
+</body>
+</html>
