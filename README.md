@@ -35,7 +35,7 @@ Almost everything you will change often is the `const SITE = { ... }` object nea
 
 Sentences on the page (hero, services, process, about, FAQ) are in the HTML. Search for `EDIT COPY`.
 
-The hero that is live is the captions line. A retention-focused alternative is in the HTML comment directly under the headline. Swap the `<h1>` and the paragraph under it if you want to test that version.
+The live headline is “One editor for your captions, Shorts and YouTube recuts.” Only the word “captions” is the lime accent. The line under it tells the client to put their deadline in the Upwork message.
 
 Do not add testimonials, star counts, client names, logos, or view counts until they are real and you have permission to show them. The page leaves that section out on purpose.
 
@@ -160,6 +160,14 @@ https://rastintj.github.io/REPO_NAME/?category=shorts#work
 ```
 
 The copy button builds this for you. You do not have to hand-edit the domain into the portfolio.
+
+## Proposal opener
+
+Paste this into an Upwork proposal. Swap `shorts` in the link for the category that matches the job: `youtube`, `ads`, `podcasts`, or `captions`.
+
+```text
+Hi [Name], [one specific detail from their post] is what I edit every day, and here are my closest samples: https://rastintj.github.io/?category=shorts — I can send a first cut by [date], and I'd suggest starting with one video as a fixed-price milestone so you can judge the work before a bigger batch.
+```
 
 ## Deploy free on GitHub Pages
 
