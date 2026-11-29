@@ -22,33 +22,38 @@ Almost everything you will change often is the `const SITE = { ... }` object nea
 
 | What | Where |
 | --- | --- |
-| Upwork profile | `SITE.upworkProfileUrl` |
-| Upwork reviews | `SITE.upworkReviewsUrl` |
-| Showreel | `SITE.showreel.provider` (`"youtube"` or `"vimeo"`) and `SITE.showreel.id` |
-| Turnaround phrase | `SITE.turnaround` (keep it a short phrase, no period — it is dropped into two sentences) |
-| Trust pills | `SITE.trust` |
-| Prices and package lines | `SITE.pricing` |
-| Launch offer | `SITE.launchOffer` |
-| Portrait | `SITE.portrait` (example: `"assets/portrait.jpg"`, or `""` to keep the empty frame) |
+| Upwork profile | `SITE.upworkUrl` (every button uses this; keep the placeholder until the real profile URL is pasted) |
+| Intro spots | `SITE.spotsLeft` (a number; the page prints “Spots left: N of 5”) |
+| Reply time | `SITE.replyTime` (leave `""`; the page prints “I reply within X” only when this is set) |
+| Photo | `SITE.photoUrl` (leave `""`; an avatar renders only when this is a path or URL) |
+| Testimonial | `SITE.testimonial` (`{ quote, name, link }`; the block renders only when `quote` is set) |
 | Before / after stills | `SITE.compare.before` and `SITE.compare.after` |
 | Portfolio | `SITE.portfolio` |
 
-Sentences on the page (hero, services, process, about, FAQ) are in the HTML. Search for `EDIT COPY`.
-
-The live headline is “One editor for your captions, Shorts and YouTube recuts.” Only the word “captions” is the lime accent. The line under it tells the client to put their deadline in the Upwork message.
+The live headline is “Your first edited short video, from $10.” Only “$10” is the lime accent. Intro prices for the first 5 clients are written in the HTML: Test Cut $10, Short Edit $30, Caption Pack $40 for 5 videos.
 
 Do not add testimonials, star counts, client names, logos, or view counts until they are real and you have permission to show them. The page leaves that section out on purpose.
 
 ### Upwork links
 
-Replace both placeholders:
+Replace the placeholder:
 
 ```js
-upworkProfileUrl: "https://www.upwork.com/freelancers/~YOUR_REAL_ID",
-upworkReviewsUrl: "https://www.upwork.com/freelancers/~YOUR_REAL_ID",
+upworkUrl: "https://www.upwork.com/freelancers/~YOUR_REAL_ID",
 ```
 
-If Upwork gives you a reviews anchor, put that full URL in `upworkReviewsUrl`. Until then, both can be the same profile link. The “View my Upwork reviews” control does not invent a rating or a review count.
+Every “Start a $10 Test Cut on Upwork” button and the small Upwork link in the header use `SITE.upworkUrl`.
+
+### Intro spots, reply time, photo, testimonial
+
+```js
+spotsLeft: 5,
+replyTime: "",
+photoUrl: "",
+testimonial: { quote: "", name: "", link: "" },
+```
+
+`spotsLeft` is how many of the first 5 intro spots are still open. Set `replyTime` to a short phrase such as `"a few hours"` only when you want “I reply within a few hours” on the page. Set `photoUrl` to an image path when you have a photo. Fill `testimonial` only with a real quote you have permission to show; leave `quote` empty and the page shows nothing there. Do not invent a review, a star rating, or a discount in exchange for a review.
 
 ### Showreel
 
@@ -115,12 +120,12 @@ compare: {
 
 Set `sample: false` when the frames are a real pair, so the “Sample” tag comes off the slider.
 
-### Portrait
+### Photo
 
-Put a photo in `assets/` and set:
+Put a photo in `assets/` and set `SITE.photoUrl`:
 
 ```js
-portrait: "assets/portrait.jpg"
+photoUrl: "assets/portrait.jpg"
 ```
 
 Leave it as `""` until you have one. The page will not invent a face.

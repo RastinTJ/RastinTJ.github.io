@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RastinTJ — One editor for your captions, Shorts and YouTube recuts</title>
-  <meta name="description" content="Tight pacing, clean audio and readable captions. Tell me your deadline and I'll say yes or no up front.">
+  <title>RastinTJ — Your first edited short video, from $10</title>
+  <meta name="description" content="I'm Rastin, a video editor new on Upwork and taking on my first 5 clients. You get a captioned vertical cut with revisions, and your payment stays in escrow until you approve it.">
   <meta name="author" content="RastinTJ">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0E0E11">
@@ -12,23 +12,23 @@
   <link rel="canonical" href="https://rastintj.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RastinTJ">
-  <meta property="og:title" content="RastinTJ — One editor for your captions, Shorts and YouTube recuts">
-  <meta property="og:description" content="Tight pacing, clean audio and readable captions. Tell me your deadline and I'll say yes or no up front.">
+  <meta property="og:title" content="RastinTJ — Your first edited short video, from $10">
+  <meta property="og:description" content="I'm Rastin, a video editor new on Upwork and taking on my first 5 clients. You get a captioned vertical cut with revisions, and your payment stays in escrow until you approve it.">
   <meta property="og:url" content="https://rastintj.github.io/">
   <meta property="og:image" content="https://rastintj.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="RastinTJ — Captions that stay readable on any footage">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="RastinTJ — One editor for your captions, Shorts and YouTube recuts">
-  <meta name="twitter:description" content="Tight pacing, clean audio and readable captions.">
+  <meta name="twitter:title" content="RastinTJ — Your first edited short video, from $10">
+  <meta name="twitter:description" content="A captioned vertical cut with revisions. Payment stays in escrow until you approve it.">
   <meta name="twitter:image" content="https://rastintj.github.io/assets/og.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Vazirmatn:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #0E0E11;
@@ -76,7 +76,6 @@
       margin-inline: auto;
       padding-inline: 24px;
     }
-    .measure { max-width: 60ch; }
     .bar-inner {
       display: flex;
       align-items: center;
@@ -84,12 +83,10 @@
       gap: 16px;
       min-height: 72px;
     }
-    .name, .bar-link {
-      text-decoration: none;
-    }
+    .name, .bar-link { text-decoration: none; }
     .name { font-weight: 600; }
     .bar-link { font-size: 14px; }
-    .name:hover, .bar-link:hover, .chips a:hover, .close:hover { color: var(--accent); }
+    .name:hover, .bar-link:hover, .chips a:hover, .close:hover, .who a:hover { color: var(--accent); }
     section { padding-block: 72px; }
     .hero h1 { margin-bottom: 20px; }
     .hl { color: var(--accent); }
@@ -98,6 +95,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      max-width: 100%;
       min-height: 48px;
       padding: 12px 18px;
       background: var(--accent);
@@ -106,11 +104,21 @@
       font: inherit;
       font-size: 14px;
       font-weight: 600;
+      line-height: 1.3;
+      text-align: center;
       border-radius: 8px;
       border: 0;
     }
     .btn:hover { background: var(--accent-hover); color: var(--ink); }
-    .work h2, .safe h2 { margin-bottom: 20px; }
+    .proof {
+      max-width: 60ch;
+      margin-top: 16px;
+      font-size: 14px;
+    }
+    @media (max-width: 420px) {
+      .proof { font-size: 13px; }
+    }
+    .work h2, .offer h2 { margin-bottom: 20px; }
     .chips {
       display: flex;
       flex-wrap: wrap;
@@ -127,17 +135,29 @@
     }
     .chips a[aria-current="true"] { border-bottom-color: var(--accent); }
     .note { max-width: 60ch; margin: 0 0 24px; }
-    .grid {
+    .grid, .offers {
       display: grid;
       grid-template-columns: 1fr;
       gap: 24px;
     }
-    .card {
+    .card, .offer {
       background: var(--card);
       border-radius: 16px;
-      overflow: hidden;
       min-width: 0;
     }
+    .card { overflow: hidden; }
+    .offer { padding: 20px; }
+    .offer h3 { margin-bottom: 10px; }
+    .offer p, .after, .steps, .about p, .sub { max-width: 60ch; }
+    .was {
+      font-weight: 400;
+      text-decoration: line-through;
+    }
+    .spots { margin: 0 0 24px; }
+    .after { margin-top: 28px; }
+    .after + .after { margin-top: 12px; }
+    .steps { margin-top: 16px; }
+    .offer .btn, .about .btn, .site-foot .btn { margin-top: 28px; }
     .thumb {
       position: relative;
       display: block;
@@ -178,11 +198,6 @@
       font-size: 18px;
       line-height: 1.3;
     }
-    .cap .fa {
-      display: block;
-      margin-top: 6px;
-      font-family: Vazirmatn, Tahoma, sans-serif;
-    }
     .badge {
       position: absolute;
       z-index: 2;
@@ -215,15 +230,24 @@
       border-color: transparent transparent transparent var(--text);
     }
     .card h3 { padding: 16px 16px 18px; }
-    .points { display: grid; gap: 18px; max-width: 60ch; }
-    .points p { max-width: 60ch; }
-    .price-line { max-width: 60ch; margin-top: 28px; color: var(--text); }
-    .safe .btn, .about .btn { margin-top: 28px; }
-    .about p { max-width: 60ch; }
-    .legal {
-      margin-top: 48px;
-      font-size: 14px;
+    .avatar {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 16px;
+      display: block;
+      margin-bottom: 20px;
     }
+    .reply { margin-top: 16px; }
+    .quote {
+      margin: 20px 0 0;
+      max-width: 60ch;
+    }
+    .quote p { margin: 0; }
+    .who { margin-top: 8px; font-size: 14px; }
+    .who a { text-decoration: none; }
+    .legal { margin-top: 16px; font-size: 14px; }
+    .site-foot { padding: 0 0 72px; }
     dialog {
       border: 0;
       padding: 16px;
@@ -269,9 +293,13 @@
     @media (min-width: 720px) {
       .grid { grid-template-columns: 1fr 1fr; }
     }
+    @media (min-width: 800px) {
+      .offers { grid-template-columns: 1fr 1fr 1fr; }
+    }
     @media (min-width: 960px) {
       h1 { font-size: 56px; }
       section { padding-block: 120px; }
+      .site-foot { padding-bottom: 120px; }
     }
     @media (min-width: 1024px) {
       .grid { grid-template-columns: 1fr 1fr 1fr; }
@@ -291,9 +319,10 @@
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
-        <h1 id="hero-title">One editor for your <span class="hl">captions</span>, Shorts and YouTube recuts.</h1>
-        <p class="sub">Tight pacing, clean audio and readable captions. Tell me your deadline and I'll say yes or no up front.</p>
-        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Hire Me on Upwork</a>
+        <h1 id="hero-title">Your first edited short video, from <span class="hl">$10</span>.</h1>
+        <p class="sub">I'm Rastin, a video editor new on Upwork and taking on my first 5 clients. You get a captioned vertical cut with revisions, and your payment stays in escrow until you approve it.</p>
+        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Start a $10 Test Cut on Upwork</a>
+        <p class="proof">Fixed price · Up to 2 revisions · Paid through Upwork</p>
       </div>
     </section>
 
@@ -306,27 +335,45 @@
       </div>
     </section>
 
-    <section class="safe" aria-labelledby="safe-title">
+    <section class="offer" aria-labelledby="offer-title">
       <div class="wrap">
-        <h2 id="safe-title">Start small, pay safely</h2>
-        <div class="points">
-          <p>One video first. Begin with a single fixed-price milestone. Upwork holds the payment until you approve the cut.</p>
-          <p>Scope in writing. Length, delivery date and 2 revision rounds are in my proposal before you accept.</p>
-          <p>Everything in one place. Files, messages and payment stay on Upwork.</p>
+        <h2 id="offer-title">Intro rates for my first 5 clients</h2>
+        <p class="spots" id="spots">Spots left: 5 of 5</p>
+        <div class="offers">
+          <article class="offer">
+            <h3>Test Cut — $10</h3>
+            <p>One video, up to 30 seconds. Trim, pacing, captions and a music bed. 1 revision.</p>
+          </article>
+          <article class="offer">
+            <h3>Short Edit — $30 <s class="was">$45</s></h3>
+            <p>One video, up to 60 seconds. Cuts, captions, clean audio and music. 2 revisions.</p>
+          </article>
+          <article class="offer">
+            <h3>Caption Pack — $40 for 5 videos <s class="was">$15 each</s></h3>
+            <p>Captions on 5 videos you've already edited, up to 45 seconds each. 1 revision each.</p>
+          </article>
         </div>
-        <p class="price-line">Starting at $15 for captions, $45 for short-form edits and $85 for cinematic recuts.</p>
-        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Hire Me on Upwork</a>
+        <p class="after">Need a cinematic recut? Message me for a quote, starting at $60.</p>
+        <p class="after">After my first 5 clients, prices go to $15, $45 and $85.</p>
+        <p class="steps">Send your clip on Upwork → I send a fixed-price offer → you approve the edit, then payment is released.</p>
+        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Start a $10 Test Cut on Upwork</a>
       </div>
     </section>
 
     <section class="about" aria-label="About">
       <div class="wrap">
-        <p>I'm Rastin, a video editor focused on captions, Shorts and YouTube recuts. I'm new on Upwork, so a small first job is a low-risk way to check my work.</p>
-        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Hire Me on Upwork</a>
-        <p class="legal">© RastinTJ</p>
+        <div id="about-extra"></div>
+        <p>I'm Rastin, a video editor focused on captions, Shorts and YouTube recuts. I'm new on Upwork, so my first 5 clients get intro rates and a $10 Test Cut to check my work.</p>
+        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Start a $10 Test Cut on Upwork</a>
       </div>
     </section>
   </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Start a $10 Test Cut on Upwork</a>
+      <p class="legal">© RastinTJ</p>
+    </div>
+  </footer>
 
   <dialog id="viewer" aria-labelledby="viewer-title">
     <button type="button" class="close" data-close>Close</button>
@@ -340,98 +387,27 @@
   <script>
     /**
      * SITE is the config. Edit this object.
-     * Proposal links (your live domain replaces the host automatically when you press Copy):
-     *   ?category=youtube
-     *   ?category=shorts
-     *   ?category=ads
-     *   ?category=podcasts
-     *   ?category=captions
+     * Buttons use SITE.upworkUrl.
+     * spotsLeft drives "Spots left: N of 5".
+     * replyTime, photoUrl, and testimonial render only when set.
+     * Category links:
+     *   ?category=youtube|shorts|ads|podcasts|captions
      * ?filter= does the same thing.
-     *
-     * Portfolio fields:
-     *   title, category (youtube|shorts|ads|podcasts|captions), aspect ("16:9" or "9:16"),
-     *   provider ("youtube"|"vimeo"|"file"), videoId (id or full URL), src (mp4 path when provider is file),
-     *   poster (optional image), look (interview|desk|wall|night|amber|highkey|podcast),
-     *   tone ("dark" = white type, "light" = black type), caption, captionFa, faLead, summary (two sentences), sample
      */
     const SITE = {
       siteUrl: "https://rastintj.github.io",
+      upworkUrl: "https://www.upwork.com/freelancers/~REPLACE_ME",
       upworkProfileUrl: "https://www.upwork.com/freelancers/~REPLACE_ME",
       upworkReviewsUrl: "https://www.upwork.com/freelancers/~REPLACE_ME",
-      showreel: {
-        provider: "youtube",
-        id: "YOUR_SHOWREEL_ID"
-      },
-      turnaround: "24–48h for captions",
-      trust: [
-        "24–48h Turnaround",
-        "2 Revision Rounds",
-        "Premiere / After Effects / DaVinci / CapCut"
-      ],
-      portrait: "",
+      spotsLeft: 5,
+      replyTime: "",
+      photoUrl: "",
+      testimonial: { quote: "", name: "", link: "" },
       compare: {
         before: "assets/raw.svg",
         after: "assets/final.svg",
         sample: true
       },
-      launchOffer: "Launch offer: the first 3 clients get 20% off any package, in exchange for an honest Upwork review.",
-      pricing: [
-        {
-          name: "Captions",
-          price: "$15",
-          unit: "per video",
-          pack: "or 5 for $60",
-          featured: true,
-          points: [
-            "Adaptive black and white, included",
-            "Your font, placed off the face",
-            "English included",
-            "1 round of text fixes"
-          ]
-        },
-        {
-          name: "Clean audio",
-          price: "$25",
-          unit: "per video",
-          pack: "",
-          featured: false,
-          points: [
-            "Voice cleanup",
-            "Leveled for social, around -14 LUFS",
-            "A music bed only when it helps",
-            "Up to 3 minutes",
-            "1 round of mix notes"
-          ]
-        },
-        {
-          name: "Short-form edit",
-          price: "$45",
-          unit: "per video",
-          pack: "",
-          featured: false,
-          points: [
-            "Hook, pacing, and the cuts that hold",
-            "A thumbnail frame from the edit",
-            "Up to 60 seconds",
-            "2 revision rounds included",
-            "Captions and audio quoted on top if you need them"
-          ]
-        },
-        {
-          name: "Cinematic recut",
-          price: "$85",
-          unit: "per video",
-          pack: "",
-          featured: false,
-          points: [
-            "Voice-over cut to matching B-roll",
-            "Beat-matched cuts",
-            "9:16 reframing and stabilization",
-            "Up to 90 seconds",
-            "2 revision rounds included"
-          ]
-        }
-      ],
       portfolio: [
         {
           title: "Talking head, hook first",
@@ -602,7 +578,7 @@
       ]
     };
 
-    const CHIPS = [
+    const CHIP_DEFS = [
       { id: "all", label: "All" },
       { id: "shorts", label: "Shorts" },
       { id: "youtube", label: "YouTube" },
@@ -633,8 +609,8 @@
       caption: "captions"
     };
 
-    function upworkUrl() {
-      const value = String(SITE.upworkProfileUrl || "").trim();
+    function upworkHref() {
+      const value = String(SITE.upworkUrl || "").trim();
       if (/^https:\/\//i.test(value)) return value;
       return "https://www.upwork.com/freelancers/~REPLACE_ME";
     }
@@ -673,6 +649,15 @@
       return { id: "all", known: false };
     }
 
+    function filledCategories() {
+      const counts = {};
+      (SITE.portfolio || []).forEach((item) => {
+        if (!item || !item.category) return;
+        counts[item.category] = (counts[item.category] || 0) + 1;
+      });
+      return CHIP_DEFS.filter((chip) => chip.id === "all" || counts[chip.id] > 0);
+    }
+
     function compareCard() {
       return {
         kind: "compare",
@@ -692,31 +677,17 @@
     }
 
     function addCaption(parent, item) {
+      if (!item.caption) return;
       const cap = document.createElement("p");
       cap.className = "cap";
-      const fa = () => {
-        if (!item.captionFa) return;
-        const node = document.createElement("span");
-        node.className = "fa";
-        node.lang = "fa";
-        node.dir = "rtl";
-        node.textContent = item.captionFa;
-        cap.append(node);
-      };
-      const en = () => {
-        if (!item.caption) return;
-        const node = document.createElement("span");
-        node.textContent = item.caption;
-        cap.append(node);
-      };
-      if (item.faLead) { fa(); en(); } else { en(); fa(); }
-      if (cap.childNodes.length) parent.append(cap);
+      cap.textContent = item.caption;
+      parent.append(cap);
     }
 
     function renderChips(active) {
       const list = document.getElementById("chips");
       list.replaceChildren();
-      CHIPS.forEach((chip) => {
+      filledCategories().forEach((chip) => {
         const li = document.createElement("li");
         const link = document.createElement("a");
         link.href = chipHref(chip.id);
@@ -848,19 +819,73 @@
       if (!dialog.open) dialog.showModal();
     }
 
+    function renderOffer() {
+      const left = Number(SITE.spotsLeft);
+      const spots = Number.isFinite(left) ? left : 5;
+      document.getElementById("spots").textContent = "Spots left: " + spots + " of 5";
+    }
+
+    function renderAbout() {
+      const extra = document.getElementById("about-extra");
+      extra.replaceChildren();
+      const photo = String(SITE.photoUrl || "").trim();
+      if (photo) {
+        const img = document.createElement("img");
+        img.className = "avatar";
+        img.src = photo;
+        img.alt = "Rastin";
+        extra.append(img);
+      }
+      const reply = String(SITE.replyTime || "").trim();
+      if (reply) {
+        const p = document.createElement("p");
+        p.className = "reply";
+        p.textContent = "I reply within " + reply;
+        extra.append(p);
+      }
+      const quote = SITE.testimonial || {};
+      const text = String(quote.quote || "").trim();
+      if (text) {
+        const block = document.createElement("blockquote");
+        block.className = "quote";
+        const p = document.createElement("p");
+        p.textContent = text;
+        block.append(p);
+        const name = String(quote.name || "").trim();
+        if (name) {
+          const who = document.createElement("p");
+          who.className = "who";
+          const link = String(quote.link || "").trim();
+          if (/^https:\/\//i.test(link)) {
+            const a = document.createElement("a");
+            a.href = link;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.textContent = name;
+            who.append(a);
+          } else {
+            who.textContent = name;
+          }
+          block.append(who);
+        }
+        extra.append(block);
+      }
+    }
+
     document.querySelectorAll("[data-upwork]").forEach((link) => {
-      link.href = upworkUrl();
+      link.href = upworkHref();
       link.target = "_blank";
       link.rel = "noopener noreferrer";
     });
+    renderOffer();
+    renderAbout();
 
     const request = requestedCategory();
     const active = request.known ? request.id : "all";
     renderChips(active);
     renderGrid(active);
     if (request.known) {
-      const work = document.getElementById("work");
-      work.scrollIntoView({ block: "start", behavior: "auto" });
+      document.getElementById("work").scrollIntoView({ block: "start", behavior: "auto" });
     }
 
     const dialog = document.getElementById("viewer");
