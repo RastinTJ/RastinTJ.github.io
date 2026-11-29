@@ -76,8 +76,8 @@ Each card is one object in `SITE.portfolio`. Copy one and edit it.
   look: "night",               // interview | desk | wall | night | amber | highkey | podcast
   tone: "dark",                // "dark" = white type, "light" = black type
   caption: "Open on the line.",
-  captionFa: "",               // Farsi line, or ""
-  faLead: false,               // true puts the Farsi line above the English
+  captionFa: "",               // optional second line, or ""
+  faLead: false,               // true puts the second line above the first
   summary: "Problem sentence. Solution sentence.",
   sample: true                 // set false only when the label should come off
 }
@@ -149,9 +149,9 @@ https://rastintj.github.io/?category=captions#work
 | `?category=shorts` | Reels, TikTok, Shorts, 9:16 |
 | `?category=ads` | Ads and commercials |
 | `?category=podcasts` | Podcasts and explainers |
-| `?category=captions` | Caption jobs, including Farsi |
+| `?category=captions` | Caption jobs |
 
-`?filter=shorts` (and the same words for the other tabs) opens the same tab. Extra aliases that also work: `reels`, `tiktok`, `talking-head`, `commercial`, `explainer`, `farsi`.
+`?filter=shorts` (and the same words for the other tabs) opens the same tab. Extra aliases that also work: `reels`, `tiktok`, `talking-head`, `commercial`, `explainer`.
 
 If the repo is a project site rather than `username.github.io`, the path includes the repo name:
 
