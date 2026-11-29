@@ -3,1384 +3,340 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!--
-    RastinTJ — where to edit
-    1. Search for "const SITE" to change the Upwork URL, showreel, prices, turnaround phrase, and portfolio.
-    2. Search for "EDIT COPY" to change the sentences on the page.
-    3. The public URL is already https://rastintj.github.io in this <head> and in SITE.siteUrl.
-    Steps live in README.md.
-  -->
   <title>RastinTJ — One editor for your captions, Shorts and YouTube recuts</title>
-  <meta name="description" content="RastinTJ edits short videos for creators and small brands. Adaptive black-and-white captions in English or Farsi, cinematic voice-over recuts, and clean audio. Hire on Upwork.">
+  <meta name="description" content="Tight pacing, clean audio and readable captions in English or Farsi. Tell me your deadline and I'll say yes or no up front.">
   <meta name="author" content="RastinTJ">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0E0E11">
   <meta name="color-scheme" content="dark">
-  <!-- Public URL: https://rastintj.github.io — keep SITE.siteUrl in sync if this changes. -->
   <link rel="canonical" href="https://rastintj.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RastinTJ">
   <meta property="og:title" content="RastinTJ — One editor for your captions, Shorts and YouTube recuts">
-  <meta property="og:description" content="Adaptive black-and-white captions in English or Farsi, cinematic voice-over recuts, and clean audio. Hire RastinTJ on Upwork.">
+  <meta property="og:description" content="Tight pacing, clean audio and readable captions in English or Farsi. Tell me your deadline and I'll say yes or no up front.">
   <meta property="og:url" content="https://rastintj.github.io/">
   <meta property="og:image" content="https://rastintj.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="RastinTJ — Captions that stay readable on any footage">
-  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="RastinTJ — One editor for your captions, Shorts and YouTube recuts">
-  <meta name="twitter:description" content="Adaptive black-and-white captions in English or Farsi, cinematic voice-over recuts, and clean audio.">
+  <meta name="twitter:description" content="Tight pacing, clean audio and readable captions in English or Farsi.">
   <meta name="twitter:image" content="https://rastintj.github.io/assets/og.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Vazirmatn:wght@500;600;700&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "RastinTJ",
-    "description": "Short-form video editing: adaptive captions in English and Farsi, cinematic voice-over recuts, and clean audio.",
-    "areaServed": "Worldwide",
-    "availableLanguage": ["English", "Persian"],
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Fredericton",
-      "addressRegion": "NB",
-      "addressCountry": "CA"
-    },
-    "url": "https://rastintj.github.io/"
-  }
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Vazirmatn:wght@600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ink: #0E0E11;
-      --surface: #18181D;
-      --paper: #F5F5F2;
+      --bg: #0E0E11;
+      --card: #18181D;
+      --text: #F5F5F2;
       --accent: #A3E635;
       --accent-hover: #BEF264;
-      --mute: #C8C6BE;
-      --line: rgba(245, 245, 242, 0.14);
-      --glass: #18181D;
-      color-scheme: dark;
+      --ink: #0E0E11;
     }
     * { box-sizing: border-box; }
     [hidden] { display: none !important; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: auto; }
     body {
       margin: 0;
-      background: var(--ink);
-      color: var(--paper);
+      background: var(--bg);
+      color: var(--text);
       font-family: Inter, sans-serif;
-      font-size: 1.05rem;
+      font-size: 18px;
       line-height: 1.6;
-      text-rendering: optimizeLegibility;
+      font-weight: 400;
+      animation: fade-in 0.55s ease both;
+    }
+    @keyframes fade-in {
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
     img, svg, video, iframe { max-width: 100%; }
-    body h1, body h2, body h3 {
-      font-family: "Space Grotesk", Inter, sans-serif;
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      line-height: 1.02;
-      margin: 0;
-      color: var(--paper);
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { font-weight: 600; font-family: inherit; }
+    h1 {
+      font-size: 36px;
+      line-height: 1.1;
+      max-width: 720px;
     }
-    body h1 {
-      font-size: clamp(2.7rem, 6vw, 5.5rem);
-      letter-spacing: -0.045em;
-      line-height: 0.92;
-      text-wrap: balance;
-    }
-    body h2 {
-      font-size: clamp(2rem, 4vw, 3.15rem);
-      letter-spacing: -0.04em;
-      text-wrap: balance;
-    }
-    body h3 { font-size: 1.3rem; }
-    p { margin: 0; }
+    h2 { font-size: 32px; line-height: 1.2; }
+    h3 { font-size: 18px; line-height: 1.35; font-weight: 600; }
     a { color: inherit; }
-    button, a, summary { -webkit-tap-highlight-color: transparent; }
+    button, a { -webkit-tap-highlight-color: transparent; }
     :focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 3px;
     }
-    .btn-gold:focus-visible,
-    .tab[aria-pressed="true"]:focus-visible { outline-color: var(--paper); }
-    ::selection { background: rgba(245, 245, 242, 0.22); color: var(--paper); }
-    .skip {
-      position: absolute;
-      left: 0.75rem;
-      top: -4rem;
-      z-index: 80;
-      background: var(--paper);
-      color: var(--ink);
-      padding: 0.55rem 0.8rem;
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 600;
+    .wrap {
+      width: min(1080px, 100%);
+      margin-inline: auto;
+      padding-inline: 24px;
     }
-    .skip:focus { top: 0.75rem; }
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-    .shell { width: min(1120px, calc(100% - 1.5rem)); margin-inline: auto; }
-    .eyebrow {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--mute);
-      margin: 0 0 0.7rem;
-    }
-    .eyebrow .key { color: var(--accent); }
-    h1 .hl { color: var(--accent); }
-    .muted { color: var(--mute); }
-    .measure { max-width: 42rem; }
-    .filmbar {
-      height: 12px;
-      background: #050506;
-      box-shadow: inset 0 1px 0 rgba(245, 245, 242, 0.35), inset 0 -1px 0 rgba(245, 245, 242, 0.35);
-    }
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(14, 14, 17, 0.92);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid rgba(245, 245, 242, 0.08);
-    }
-    .nav {
+    .measure { max-width: 60ch; }
+    .bar-inner {
       display: flex;
       align-items: center;
-      gap: 0.45rem;
-      min-height: 4.15rem;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 72px;
     }
-    .wordmark {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
+    .name, .bar-link {
       text-decoration: none;
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 600;
-      letter-spacing: -0.04em;
-      font-size: 1.02rem;
-      white-space: nowrap;
     }
-    .wordmark .bar {
-      width: 8px;
-      height: 14px;
-      background: var(--paper);
-      display: inline-block;
-    }
-    .nav-links {
-      display: none;
-      align-items: center;
-      gap: 1.25rem;
-      margin-left: auto;
-    }
-    .nav-links a {
-      text-decoration: none;
-      color: var(--mute);
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.75rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-    .nav-links a:hover, #mobile-menu a:hover { color: var(--accent); }
-    .nav-cta { margin-left: auto; }
-    .menu-btn {
-      width: 42px;
-      height: 42px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: transparent;
-      color: var(--paper);
-      border: 1px solid rgba(245, 245, 242, 0.22);
-      cursor: pointer;
-      flex: 0 0 auto;
-    }
-    .menu-btn svg { width: 20px; height: 20px; }
-    #mobile-menu {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 100%;
-      background: rgba(14, 14, 17, 0.98);
-      border-bottom: 1px solid var(--line);
-      padding: 0.25rem 1rem 0.8rem;
-      display: flex;
-      flex-direction: column;
-    }
-    #mobile-menu a {
-      text-decoration: none;
-      padding: 0.85rem 0;
-      border-top: 1px solid rgba(245, 245, 242, 0.08);
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 1.15rem;
-    }
-    @media (min-width: 960px) {
-      .menu-btn { display: none; }
-      .nav-links { display: flex; }
-      .nav-cta { margin-left: 1.15rem; }
-      .wordmark { font-size: 1.15rem; }
-    }
+    .name { font-weight: 600; }
+    .bar-link { font-size: 14px; }
+    .name:hover, .bar-link:hover, .chips a:hover, .close:hover { color: var(--accent); }
+    section { padding-block: 72px; }
+    .hero h1 { margin-bottom: 20px; }
+    .hl { color: var(--accent); }
+    .sub { max-width: 60ch; margin-bottom: 28px; }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.4rem;
-      min-height: 44px;
-      padding: 0.65rem 0.75rem;
-      border: 1px solid transparent;
-      text-decoration: none;
-      cursor: pointer;
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 600;
-      font-size: 0.68rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      white-space: nowrap;
-      background: transparent;
-      color: var(--paper);
-    }
-    @media (min-width: 400px) {
-      .btn { font-size: 0.76rem; letter-spacing: 0.12em; padding: 0.7rem 1rem; }
-    }
-    .btn-gold { background: var(--accent); color: #0E0E11; }
-    .btn-gold:hover { background: var(--accent-hover); color: #0E0E11; }
-    .btn-ghost { border-color: rgba(245, 245, 242, 0.28); }
-    .btn-ghost:hover { border-color: rgba(245, 245, 242, 0.55); color: var(--accent); }
-    .text-link, .text-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      min-height: 44px;
-      color: var(--paper);
-      background: none;
-      border: 0;
-      padding: 0;
-      cursor: pointer;
+      min-height: 48px;
+      padding: 12px 18px;
+      background: var(--accent);
+      color: var(--ink);
       text-decoration: none;
       font: inherit;
-      border-bottom: 1px solid transparent;
-    }
-    .text-link { border-bottom-color: rgba(245, 245, 242, 0.4); }
-    .text-link:hover { color: var(--accent); }
-    .text-btn:hover { color: var(--paper); }
-    .text-link svg, .text-btn svg { width: 16px; height: 16px; }
-    .hero-grid {
-      display: grid;
-      gap: 2.25rem;
-      padding: 2.25rem 0 3rem;
-      align-items: center;
-    }
-    @media (min-width: 960px) {
-      .hero-grid {
-        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-        gap: 3rem;
-        padding: 3.4rem 0 4.2rem;
-      }
-    }
-    .sub {
-      margin-top: 1.1rem;
-      max-width: 38rem;
-      color: var(--mute);
-      font-size: 1.05rem;
-    }
-    .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.35rem; }
-    .hero-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem 1.25rem;
-      margin-top: 0.35rem;
-      align-items: center;
-    }
-    .pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      list-style: none;
-      padding: 0;
-      margin: 1.2rem 0 0;
-    }
-    .pills li {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      border: 1px solid var(--line);
-      padding: 0.38rem 0.6rem;
-      font-size: 0.78rem;
-      letter-spacing: 0.01em;
-    }
-    .pills li::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      background: var(--paper);
-      flex: 0 0 auto;
-    }
-    .demo-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      background: #000;
-      overflow: hidden;
-      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(245, 245, 242, 0.16);
-    }
-    .scene { position: absolute; inset: 0; isolation: isolate; }
-    .scene-light { animation: caption-swap 8.4s ease-in-out infinite; }
-    @keyframes caption-swap {
-      0%, 34% { opacity: 0; }
-      46%, 84% { opacity: 1; }
-      96%, 100% { opacity: 0; }
-    }
-    .scene-dark {
-      background:
-        radial-gradient(55% 80% at 82% 42%, rgba(245, 245, 242, 0.14), transparent 60%),
-        linear-gradient(180deg, #1a1a1c 0%, #09090b 100%);
-    }
-    .scene-light {
-      background: linear-gradient(180deg, #f7f4ee 0%, #ddd4c6 100%);
-    }
-    .window {
-      position: absolute;
-      right: 8%;
-      top: 18%;
-      width: 26%;
-      height: 52%;
-      overflow: hidden;
-      background:
-        linear-gradient(#141416, #141416) 50% 50% / 8% 100% no-repeat,
-        linear-gradient(#141416, #141416) 50% 50% / 100% 8% no-repeat,
-        linear-gradient(180deg, #f4f4f2, #8e8e8a 46%, #3a3a38);
-      box-shadow: 0 0 40px rgba(245, 245, 242, 0.12);
-    }
-    .bokeh {
-      position: absolute;
-      border-radius: 50%;
-      background: rgba(255, 248, 230, 0.5);
-    }
-    .b1 { width: 18%; height: 14%; left: 18%; top: 16%; }
-    .b2 { width: 10%; height: 8%; right: 16%; top: 38%; }
-    .b3 { width: 22%; height: 16%; left: 30%; bottom: 18%; opacity: 0.7; }
-    .figure { position: absolute; width: 28%; }
-    .scene-dark .figure { left: 12%; bottom: 24%; height: 50%; }
-    .scene-light .figure { left: 10%; top: 18%; height: 40%; width: 24%; }
-    .head {
-      position: absolute;
-      left: 50%;
-      top: 0;
-      width: 48%;
-      aspect-ratio: 1 / 1.16;
-      transform: translateX(-50%);
-      border-radius: 50%;
-    }
-    .scene-dark .head {
-      background: radial-gradient(circle at 62% 38%, #5a4032, #1a120e 68%);
-      box-shadow: 10px 0 0 rgba(242, 215, 164, 0.18);
-    }
-    .scene-light .head { background: radial-gradient(circle at 40% 38%, #3a312b, #120f0d 70%); }
-    .hair {
-      position: absolute;
-      left: 50%;
-      top: -4%;
-      width: 104%;
-      height: 46%;
-      transform: translateX(-50%);
-      background: #120e0b;
-      border-radius: 50% 50% 42% 42%;
-    }
-    .shoulders {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 60%;
-      clip-path: polygon(8% 100%, 22% 18%, 50% 0, 80% 18%, 94% 100%);
-    }
-    .scene-dark .shoulders { background: #16120f; }
-    .scene-light .shoulders { background: #1a1613; }
-    .lb {
-      position: absolute;
-      left: 0;
-      right: 0;
-      height: 9%;
-      background: #050506;
-      z-index: 4;
-      pointer-events: none;
-    }
-    .lb.top { top: 0; box-shadow: inset 0 -1px 0 rgba(245, 245, 242, 0.55); }
-    .lb.bot { bottom: 0; box-shadow: inset 0 1px 0 rgba(245, 245, 242, 0.55); }
-    .burn {
-      position: absolute;
-      z-index: 3;
-      left: 8%;
-      right: 8%;
-      bottom: 14%;
-      margin: 0;
-      text-align: center;
+      font-size: 14px;
       font-weight: 600;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-    }
-    .burn .en, .burn .fa { display: block; }
-    .demo-frame .burn .en {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(1.05rem, 2vw, 1.7rem);
-    }
-    .demo-frame .burn .fa {
-      font-family: Vazirmatn, Tahoma, sans-serif;
-      font-size: clamp(0.95rem, 1.6vw, 1.25rem);
-      margin-top: 0.28rem;
-      font-weight: 600;
-    }
-    .tone-dark, .scene-dark .burn { color: var(--paper); }
-    .tone-light, .scene-light .burn { color: #11110f; }
-    .tc {
-      position: absolute;
-      z-index: 3;
-      top: 13%;
-      left: 4%;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.68rem;
-      letter-spacing: 0.14em;
-    }
-    .scene-dark .tc { color: rgba(245, 245, 242, 0.72); }
-    .scene-light .tc { color: rgba(11, 11, 12, 0.62); }
-    .demo-tag {
-      position: absolute;
-      z-index: 5;
-      top: 13%;
-      right: 4%;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.64rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--paper);
-      background: rgba(14, 14, 17, 0.78);
-      border: 1px solid rgba(245, 245, 242, 0.28);
-      padding: 0.22rem 0.4rem;
-    }
-    .demo-note { margin-top: 0.7rem; color: var(--mute); font-size: 0.92rem; }
-    .section { padding: 4.25rem 0; }
-    @media (min-width: 800px) { .section { padding: 5.75rem 0; } }
-    .sec-head { max-width: 40rem; margin-bottom: 1.6rem; }
-    .sec-head h2 { margin: 0.2rem 0 0.7rem; }
-    .lede { color: var(--mute); max-width: 40rem; }
-    section, [id] { scroll-margin-top: 5.1rem; }
-    .service-grid {
-      display: grid;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-    .service-grid article { padding: 1.2rem 0.2rem 1.35rem; border-top: 1px solid var(--line); }
-    .service-grid article:first-child { border-top: 0; }
-    .service-grid h3 { font-size: 1.25rem; margin: 0.35rem 0 0.45rem; }
-    .service-grid p { color: var(--mute); }
-    .num {
-      font-family: "Space Grotesk", sans-serif;
-      color: rgba(245, 245, 242, 0.72);
-      letter-spacing: 0.16em;
-      font-size: 0.78rem;
-    }
-    @media (min-width: 900px) {
-      .service-grid { grid-template-columns: repeat(4, 1fr); }
-      .service-grid article {
-        border-top: 0;
-        border-left: 1px solid var(--line);
-        padding: 1.35rem 1.1rem 1.5rem;
-      }
-      .service-grid article:first-child { border-left: 0; }
-    }
-    .audience { margin-top: 1rem; color: var(--mute); font-size: 0.95rem; }
-    .tabstrip {
-      display: flex;
-      gap: 0.15rem;
-      overflow-x: auto;
-      border-bottom: 1px solid var(--line);
-      scrollbar-width: thin;
-      scroll-snap-type: x proximity;
-    }
-    .tab-unit { display: flex; align-items: stretch; flex: 0 0 auto; scroll-snap-align: start; }
-    .tab, .tab-copy {
-      background: transparent;
+      border-radius: 8px;
       border: 0;
-      color: var(--mute);
-      cursor: pointer;
-      font-family: "Space Grotesk", sans-serif;
     }
-    .tab {
-      padding: 0.85rem 0.2rem 0.8rem 0.85rem;
-      font-size: 0.82rem;
-      letter-spacing: 0.02em;
-      white-space: nowrap;
-    }
-    .tab[aria-pressed="true"] {
-      color: #0E0E11;
-      background: var(--accent);
-      box-shadow: none;
-    }
-    .tab-copy {
-      width: 2rem;
-      display: grid;
-      place-items: center;
-      color: rgba(200, 198, 190, 0.7);
-    }
-    .tab-copy svg { width: 14px; height: 14px; }
-    .tab-unit:has(.tab[aria-pressed="true"]) .tab-copy,
-    .tab-copy.is-copied { color: var(--paper); }
-    .copy-row {
+    .btn:hover { background: var(--accent-hover); color: var(--ink); }
+    .work h2, .safe h2 { margin-bottom: 20px; }
+    .chips {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
-      gap: 0.7rem 1rem;
-      margin-top: 0.9rem;
+      gap: 8px 14px;
+      margin: 0 0 28px;
+      padding: 0;
+      list-style: none;
     }
-    .copy-label {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.72rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--mute);
+    .chips a {
+      font-size: 14px;
+      text-decoration: none;
+      padding-bottom: 3px;
+      border-bottom: 2px solid transparent;
     }
-    .url {
-      flex: 1 1 14rem;
-      min-width: 0;
+    .chips a[aria-current="true"] { border-bottom-color: var(--accent); }
+    .note { max-width: 60ch; margin: 0 0 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
       overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      font-family: ui-monospace, "Cascadia Mono", ui-monospace, monospace;
-      font-size: 0.78rem;
-      color: var(--mute);
-      border-bottom: 1px solid rgba(245, 245, 242, 0.16);
-      padding-bottom: 0.15rem;
+      min-width: 0;
     }
-    .copy-btn {
-      min-height: 40px;
-      padding: 0.4rem 0.7rem;
-      background: transparent;
-      color: var(--paper);
-      border: 1px solid rgba(245, 245, 242, 0.28);
-      cursor: pointer;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.75rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-    .copy-btn:hover { color: var(--paper); background: transparent; }
-    .work-count { margin: 1rem 0 0.8rem; color: var(--mute); font-size: 0.92rem; }
-    .grid-cards { display: grid; gap: 1.35rem 1.1rem; }
-    @media (min-width: 720px) { .grid-cards { grid-template-columns: 1fr 1fr; } }
-    @media (min-width: 1040px) { .grid-cards { grid-template-columns: 1fr 1fr 1fr; } }
-    .card { min-width: 0; display: flex; flex-direction: column; }
-    .poster-btn {
+    .thumb {
       position: relative;
       display: block;
       width: 100%;
+      aspect-ratio: 9 / 16;
       padding: 0;
       border: 0;
-      background: #070708;
-      cursor: pointer;
+      background: var(--card);
       color: inherit;
+      cursor: pointer;
+      text-align: left;
     }
-    .stage {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      background: #070708;
-      overflow: hidden;
-    }
-    .stage::before {
-      content: "";
-      position: absolute;
-      inset: 8px;
-      z-index: 3;
-      pointer-events: none;
-      background:
-        linear-gradient(var(--paper), var(--paper)) left top / 12px 1px no-repeat,
-        linear-gradient(var(--paper), var(--paper)) left top / 1px 12px no-repeat,
-        linear-gradient(var(--paper), var(--paper)) right top / 12px 1px no-repeat,
-        linear-gradient(var(--paper), var(--paper)) right top / 1px 12px no-repeat,
-        linear-gradient(var(--paper), var(--paper)) left bottom / 12px 1px no-repeat,
-        linear-gradient(var(--paper), var(--paper)) left bottom / 1px 12px no-repeat,
-        linear-gradient(var(--paper), var(--paper)) right bottom / 12px 1px no-repeat,
-        linear-gradient(var(--paper), var(--paper)) right bottom / 1px 12px no-repeat;
-      opacity: 0.75;
-    }
-    .fit { position: absolute; inset: 0; }
-    .fit.is-portrait {
-      top: 0;
-      bottom: 0;
-      height: 100%;
-      width: auto;
-      aspect-ratio: 9 / 16;
-      left: 50%;
-      transform: translateX(-50%);
-      box-shadow: 0 0 0 1px rgba(245, 245, 242, 0.28);
-    }
-    .look { position: absolute; inset: 0; }
-    .poster-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .badge {
-      position: absolute;
-      z-index: 4;
-      top: 10px;
-      left: 10px;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.62rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      background: rgba(14, 14, 17, 0.78);
-      color: var(--paper);
-      border: 1px solid rgba(245, 245, 242, 0.28);
-      padding: 0.28rem 0.4rem;
-    }
-    .play {
-      position: absolute;
-      z-index: 4;
-      left: 50%;
-      top: 50%;
-      width: 52px;
-      height: 52px;
-      transform: translate(-50%, -50%);
-      border-radius: 50%;
-      background: var(--paper);
-      color: var(--ink);
-      display: grid;
-      place-items: center;
-      pointer-events: none;
-      transition: transform 0.2s ease;
-    }
-    .play svg { width: 20px; height: 20px; margin-left: 2px; }
-    .poster-btn:hover .play, .poster-btn:focus-visible .play { transform: translate(-50%, -50%) scale(1.06); }
-    .card-body { padding: 0.8rem 0.1rem 0; }
-    .card-meta {
-      display: flex;
-      justify-content: space-between;
-      gap: 0.5rem;
-      margin: 0;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.68rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--mute);
-    }
-    .card h3 { margin: 0.4rem 0 0.4rem; font-size: 1.22rem; }
-    .card .summary { color: var(--mute); font-size: 0.95rem; }
-    .look .burn { bottom: 11%; }
-    .look .burn .en { font-family: "Space Grotesk", sans-serif; font-size: 0.98rem; }
-    .look .burn .fa {
-      font-family: Vazirmatn, Tahoma, sans-serif;
-      font-size: 0.84rem;
-      margin-top: 0.2rem;
-    }
-    .look .burn.fa-lead .fa { font-size: 1.02rem; }
-    .look .burn.fa-lead .en { font-size: 0.75rem; margin-top: 0.18rem; }
-    .look-interview {
-      background:
-        radial-gradient(circle at 32% 40%, #2a221c 0 7%, transparent 7.4%),
-        radial-gradient(ellipse at 32% 82%, #1a1612 0 24%, transparent 24.6%),
-        linear-gradient(#d4d4d1, #4a4a48) 76% 18% / 18% 42% no-repeat,
-        radial-gradient(80% 80% at 70% 30%, #3a3128, #100e0c 72%);
-    }
-    .look-desk {
-      background:
-        radial-gradient(circle at 48% 36%, #2c241c 0 6.5%, transparent 6.9%),
-        radial-gradient(ellipse at 48% 60%, #1a1612 0 16%, transparent 16.6%),
-        linear-gradient(#3a332c, #3a332c) center bottom / 100% 22% no-repeat,
-        linear-gradient(#1c1814, #0e0c0b);
-    }
-    .look-wall {
-      background:
-        radial-gradient(circle at 28% 30%, #1a1714 0 6%, transparent 6.4%),
-        radial-gradient(ellipse at 28% 46%, #241e1a 0 13%, transparent 13.5%),
-        linear-gradient(180deg, #f4f0e8, #ddd6ca);
-    }
-    .look-night {
-      background:
-        radial-gradient(circle at 34% 40%, #151822 0 7%, transparent 7.4%),
-        radial-gradient(ellipse at 34% 76%, #0c0e14 0 22%, transparent 22.6%),
-        radial-gradient(circle at 76% 30%, rgba(245, 245, 242, 0.75) 0 2%, rgba(245, 245, 242, 0.16) 10%, transparent 20%),
-        linear-gradient(180deg, #151822, #07080c);
-    }
-    .look-amber {
-      background:
-        radial-gradient(circle at 50% 34%, rgba(245, 245, 242, 0.22), transparent 24%),
-        radial-gradient(circle at 50% 34%, #3a2a18 0 9%, transparent 9.6%),
-        radial-gradient(ellipse at 50% 62%, #24180f 0 16%, transparent 16.8%),
-        linear-gradient(180deg, #2a1c12, #0c0a09);
-    }
-    .look-highkey {
-      background:
-        radial-gradient(circle at 72% 28%, #1c1916 0 5.5%, transparent 5.9%),
-        radial-gradient(ellipse at 72% 42%, #2a241f 0 11%, transparent 11.5%),
-        linear-gradient(160deg, #f7f5f1, #e4ddd2);
-    }
-    .look-podcast {
-      background:
-        repeating-linear-gradient(90deg, transparent 0 6px, rgba(245, 245, 242, 0.8) 6px 8px, transparent 8px 14px) 64% 46% / 32% 14% no-repeat,
-        radial-gradient(circle at 30% 42%, #2a2118 0 8%, transparent 8.4%),
-        radial-gradient(ellipse at 30% 78%, #1a140f 0 22%, transparent 22.6%),
-        linear-gradient(#161310, #0c0b0a);
-    }
-    .empty {
-      border: 1px solid var(--line);
-      padding: 1.4rem 1rem;
-      color: var(--mute);
-    }
-    .compare {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      background: #000;
-      overflow: hidden;
-      touch-action: none;
-      user-select: none;
-      box-shadow: 0 0 0 1px rgba(245, 245, 242, 0.16);
-    }
-    .compare img {
+    .thumb img, .still {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
     }
-    .compare .before { position: absolute; inset: 0; }
-    .handle {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      width: 2px;
-      background: var(--paper);
-      transform: translateX(-1px);
-      z-index: 3;
-      pointer-events: none;
+    .still {
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+      background: #2a2a31;
+      color: var(--text);
     }
-    .handle::after {
-      content: "";
+    .still[data-look="interview"] { background: #303038; }
+    .still[data-look="desk"] { background: #26262e; }
+    .still[data-look="night"] { background: #222833; }
+    .still[data-look="podcast"] { background: #2c2c34; }
+    .still[data-look="amber"] { background: #323232; }
+    .still.tone-light { background: #e4e4e1; color: var(--ink); }
+    .cap {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+    .cap .fa {
+      display: block;
+      margin-top: 6px;
+      font-family: Vazirmatn, Tahoma, sans-serif;
+    }
+    .badge {
       position: absolute;
-      top: 50%;
+      z-index: 2;
+      top: 12px;
+      left: 12px;
+      font-size: 14px;
+      line-height: 1.3;
+      color: var(--text);
+      background: #0E0E11;
+      padding: 4px 8px;
+    }
+    .play {
+      position: absolute;
+      z-index: 2;
       left: 50%;
-      width: 36px;
-      height: 36px;
+      top: 46%;
+      width: 48px;
+      height: 48px;
       transform: translate(-50%, -50%);
       border-radius: 50%;
-      border: 2px solid var(--paper);
-      background:
-        linear-gradient(var(--paper), var(--paper)) 11px 50% / 7px 2px no-repeat,
-        linear-gradient(var(--paper), var(--paper)) 18px 50% / 7px 2px no-repeat,
-        #0E0E11;
+      background: rgba(14, 14, 17, 0.72);
     }
-    .compare input[type="range"] {
-      position: absolute;
-      inset: 0;
-      z-index: 4;
-      width: 100%;
-      height: 100%;
-      margin: 0;
-      opacity: 0;
-      cursor: ew-resize;
-    }
-    .compare:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
-    .tag {
-      position: absolute;
-      z-index: 3;
-      top: 12px;
-      pointer-events: none;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.68rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      background: rgba(11, 11, 12, 0.72);
-      border: 1px solid rgba(245, 245, 242, 0.2);
-      padding: 0.28rem 0.45rem;
-    }
-    .tag.left { left: 12px; }
-    .tag.right { right: 12px; }
-    .tag.sample { left: 12px; bottom: 12px; top: auto; color: var(--paper); border-color: rgba(245, 245, 242, 0.35); }
-    .hint { margin-top: 0.7rem; color: var(--mute); font-size: 0.92rem; }
-    .steps, .why-grid, .price-grid { display: grid; gap: 0.9rem; }
-    @media (min-width: 800px) {
-      .steps { grid-template-columns: repeat(3, 1fr); }
-      .why-grid { grid-template-columns: 1fr 1fr; }
-    }
-    @media (min-width: 760px) {
-      .price-grid { grid-template-columns: 1fr 1fr; }
-    }
-    .glass {
-      background: var(--glass);
-      border: 1px solid var(--line);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
-      backdrop-filter: blur(16px);
-      padding: 1.15rem 1.05rem 1.25rem;
-    }
-    .step h3, .why-grid h3 { font-size: 1.28rem; margin: 0.45rem 0 0.4rem; }
-    .step p, .why-grid p { color: var(--mute); }
-    .step .icon, .why-grid .icon { width: 22px; height: 22px; color: var(--paper); }
-    .offer {
-      border: 1px solid var(--line);
-      border-left: 3px solid rgba(245, 245, 242, 0.45);
-      padding: 0.9rem 1rem;
-      margin-bottom: 1rem;
-      background: var(--surface);
-    }
-    .price-card.is-featured {
-      border-color: rgba(245, 245, 242, 0.42);
-    }
-    .price {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 2.4rem;
-      letter-spacing: -0.04em;
-      margin: 0.2rem 0 0;
-      color: var(--accent);
-    }
-    .price span, .pack { display: block; font-size: 0.92rem; letter-spacing: 0; color: var(--mute); font-family: Inter, sans-serif; }
-    .pack { margin-top: 0.15rem; color: var(--accent); }
-    .price-card ul { margin: 0.9rem 0 0; padding: 0; list-style: none; }
-    .price-card li {
-      position: relative;
-      padding-left: 0.9rem;
-      margin: 0.4rem 0;
-      color: var(--mute);
-      font-size: 0.95rem;
-    }
-    .price-card li::before {
+    .play::before {
       content: "";
       position: absolute;
-      left: 0;
-      top: 0.55em;
-      width: 6px;
-      height: 1px;
-      background: rgba(245, 245, 242, 0.45);
+      left: 19px;
+      top: 16px;
+      border-style: solid;
+      border-width: 8px 0 8px 13px;
+      border-color: transparent transparent transparent var(--text);
     }
-    .fine { margin-top: 1rem; color: var(--mute); font-size: 0.92rem; }
-    .end-cta { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; align-items: center; margin-top: 1.2rem; }
-    .about-grid { display: grid; gap: 1.5rem; align-items: start; }
-    @media (min-width: 860px) {
-      .about-grid { grid-template-columns: minmax(200px, 280px) minmax(0, 1fr); gap: 2.5rem; }
+    .card h3 { padding: 16px 16px 18px; }
+    .points { display: grid; gap: 18px; max-width: 60ch; }
+    .points p { max-width: 60ch; }
+    .price-line { max-width: 60ch; margin-top: 28px; color: var(--text); }
+    .safe .btn, .about .btn { margin-top: 28px; }
+    .about p { max-width: 60ch; }
+    .legal {
+      margin-top: 48px;
+      font-size: 14px;
     }
-    .portrait { width: min(100%, 260px); margin: 0; }
-    @media (min-width: 860px) { .portrait { width: auto; } }
-    .portrait-frame {
-      aspect-ratio: 4 / 5;
-      background: var(--surface);
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 0 0 1px rgba(245, 245, 242, 0.18);
-    }
-    .portrait-frame .edge { height: 18px; background: #050506; box-shadow: inset 0 0 0 1px rgba(245, 245, 242, 0.2); }
-    .portrait-slot {
-      flex: 1;
-      display: grid;
-      place-items: center;
-      text-align: center;
-      padding: 1rem;
-      color: var(--mute);
-    }
-    .portrait-slot.has-photo { padding: 0; display: block; }
-    .portrait-slot img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    figcaption { margin-top: 0.55rem; color: var(--mute); font-size: 0.88rem; }
-    .about-copy p + p { margin-top: 0.9rem; }
-    .faq details { border-top: 1px solid var(--line); }
-    .faq details:last-child { border-bottom: 1px solid var(--line); }
-    .faq summary {
-      cursor: pointer;
-      list-style: none;
-      padding: 1.05rem 0;
-      display: flex;
-      justify-content: space-between;
-      gap: 1rem;
-      align-items: center;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 1.12rem;
-      letter-spacing: -0.02em;
-    }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; color: var(--paper); font-size: 1.4rem; font-weight: 500; }
-    .faq details[open] summary::after { content: "–"; }
-    .faq details p { padding: 0 0 1.1rem; max-width: 68ch; color: var(--mute); }
-    .site-footer { padding: 0; }
-    .footer-inner { padding: 3.5rem 0 3rem; }
-    .footer-meta { margin-top: 1.6rem; color: var(--mute); font-size: 0.88rem; }
-    .footer-meta p + p { margin-top: 0.25rem; }
-    .noscript {
-      background: var(--surface);
-      color: var(--paper);
-      padding: 0.8rem 0;
-      border-bottom: 1px solid var(--line);
-    }
-    dialog.lb {
+    dialog {
       border: 0;
-      padding: 0;
-      margin: 0;
-      background: transparent;
+      padding: 16px;
+      margin: auto;
+      width: min(520px, calc(100% - 32px));
+      max-height: calc(100% - 32px);
+      background: var(--card);
+      color: var(--text);
     }
-    dialog.lb:not([open]) { display: none !important; }
-    dialog.lb[open] {
-      display: block;
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      max-width: none;
-      max-height: none;
-      overflow: auto;
-    }
-    dialog.lb::backdrop { background: rgba(5, 5, 6, 0.84); }
-    .lb-center {
-      min-height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-    }
-    .lb-panel {
-      width: min(960px, 100%);
-      background: var(--surface);
-      border: 1px solid var(--line);
-      padding: 1rem 1rem 1.15rem;
-      position: relative;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
-    }
-    dialog.lb.is-tall .lb-panel { width: min(420px, 100%); }
-    .lb-close {
-      position: absolute;
-      top: 0.55rem;
-      right: 0.55rem;
-      width: 40px;
-      height: 40px;
-      display: grid;
-      place-items: center;
-      background: transparent;
-      color: var(--paper);
-      border: 1px solid var(--line);
+    dialog.wide { width: min(880px, calc(100% - 32px)); }
+    dialog::backdrop { background: rgba(14, 14, 17, 0.86); }
+    dialog:not([open]) { display: none; }
+    .close {
+      background: none;
+      border: 0;
+      color: inherit;
+      font: inherit;
+      font-size: 14px;
+      padding: 0 0 12px;
       cursor: pointer;
     }
-    .lb-close svg { width: 18px; height: 18px; }
-    .lb-panel h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); padding-right: 2.5rem; margin: 0.15rem 0 0.75rem; }
-    .lb-media iframe, .lb-media video {
-      display: block;
+    #viewer-title { font-size: 18px; margin-bottom: 12px; }
+    .frame {
       width: 100%;
       border: 0;
       background: #000;
       aspect-ratio: 16 / 9;
+      display: block;
     }
-    .lb-media.is-tall iframe, .lb-media.is-tall video { aspect-ratio: 9 / 16; max-height: 70vh; }
-    .slate {
-      min-height: 220px;
+    .frame.tall { aspect-ratio: 9 / 16; max-height: 70vh; }
+    .pair { display: grid; gap: 16px; }
+    .pair figure { margin: 0; }
+    .pair img {
+      width: 100%;
       aspect-ratio: 16 / 9;
-      display: grid;
-      align-content: center;
-      justify-items: center;
-      text-align: center;
-      gap: 0.45rem;
-      padding: 1.5rem;
-      background:
-        radial-gradient(circle at 50% 40%, rgba(245, 245, 242, 0.08), transparent 46%),
-        repeating-linear-gradient(90deg, transparent 0 12px, rgba(245, 245, 242, 0.16) 12px 13px) center 58% / 46% 8px no-repeat,
-        #0E0E11;
+      object-fit: cover;
+      border-radius: 16px;
+      background: #000;
+      display: block;
     }
-    .is-tall .slate { aspect-ratio: 9 / 16; min-height: 360px; }
-    .slate-h {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 1.35rem;
-      letter-spacing: -0.03em;
-      max-width: 16ch;
+    .pair figcaption { font-size: 14px; margin-top: 6px; }
+    .empty-slot { padding: 8px 0 4px; }
+    @media (min-width: 720px) {
+      .grid { grid-template-columns: 1fr 1fr; }
     }
-    #lightbox-summary { margin-top: 0.85rem; color: var(--mute); }
+    @media (min-width: 960px) {
+      h1 { font-size: 56px; }
+      section { padding-block: 120px; }
+    }
+    @media (min-width: 1024px) {
+      .grid { grid-template-columns: 1fr 1fr 1fr; }
+    }
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .scene-light { animation: none; }
-      .demo-frame {
-        display: grid;
-        grid-template-columns: 1fr;
-        aspect-ratio: auto;
-        overflow: visible;
-        box-shadow: none;
-        gap: 0.6rem;
-        background: transparent;
-      }
-      .scene { position: relative; aspect-ratio: 16 / 9; box-shadow: 0 0 0 1px rgba(245, 245, 242, 0.16); }
-      .demo-frame .lb, .demo-tag { display: none; }
-      .play { transition: none; }
-    }
-    @media (prefers-reduced-motion: reduce) and (min-width: 800px) {
-      .demo-frame { grid-template-columns: 1fr 1fr; }
+      body { animation: none; }
     }
   </style>
 </head>
 <body>
-  <a class="skip" href="#content">Skip to content</a>
-  <header class="site-header" id="top">
-    <div class="shell nav">
-      <a class="wordmark" href="#top"><span class="bar" aria-hidden="true"></span>RastinTJ</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#work">Work</a>
-        <a href="#process">Process</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu">
-        <span class="sr-only">Menu</span>
-        <i data-lucide="menu" class="icon-menu"></i>
-        <i data-lucide="x" class="icon-close" hidden></i>
-      </button>
-      <a class="btn btn-gold nav-cta" data-upwork="profile">Hire Me on Upwork</a>
-    </div>
-    <div id="mobile-menu" hidden>
-      <a href="#work">Work</a>
-      <a href="#compare">Compare</a>
-      <a href="#process">Process</a>
-      <a href="#why">Why Upwork</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
-      <a data-upwork="reviews">View my Upwork reviews</a>
+  <header class="bar" id="top">
+    <div class="wrap bar-inner">
+      <a class="name" href="#top">RastinTJ</a>
+      <a class="bar-link" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Upwork</a>
     </div>
   </header>
-  <noscript>
-    <div class="noscript">
-      <p class="shell">JavaScript is off, so the project filter and video viewer will not run. The Upwork buttons on this page still work.</p>
-    </div>
-  </noscript>
-  <main id="content">
+  <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="filmbar" aria-hidden="true"></div>
-      <div class="shell hero-grid">
-        <div>
-          <!-- EDIT COPY: hero. Only the word "captions" uses the accent. -->
-          <p class="eyebrow">Fredericton, NB · English and Farsi · Remote</p>
-          <h1 id="hero-title">One editor for your <span class="hl">captions</span>, Shorts and YouTube recuts.</h1>
-          <p class="sub">Tight pacing, clean audio and readable captions. Tell me your deadline in your Upwork message and I'll say yes or no up front.</p>
-          <div class="actions">
-            <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
-            <a class="btn btn-ghost" href="#work">See the work</a>
-          </div>
-          <div class="hero-links">
-            <button type="button" class="text-btn" id="showreel-btn" aria-haspopup="dialog">
-              <i data-lucide="play"></i> Play showreel
-            </button>
-            <a class="text-link" data-upwork="reviews">View my Upwork reviews <i data-lucide="arrow-up-right"></i></a>
-          </div>
-          <ul class="pills" id="trust">
-            <li>24–48h Turnaround</li>
-            <li>2 Revision Rounds</li>
-            <li>Premiere / After Effects / DaVinci / CapCut</li>
-          </ul>
-        </div>
-        <div>
-          <div class="demo-frame">
-            <div class="scene scene-dark">
-              <div class="window" aria-hidden="true">
-                <span class="bokeh b1"></span>
-                <span class="bokeh b2"></span>
-                <span class="bokeh b3"></span>
-              </div>
-              <div class="figure" aria-hidden="true">
-                <div class="head"><div class="hair"></div></div>
-                <div class="shoulders"></div>
-              </div>
-              <p class="burn">
-                <span class="en">The line stays readable.</span>
-                <span class="fa" lang="fa" dir="rtl">این خط خوانا می‌ماند.</span>
-              </p>
-              <span class="tc" aria-hidden="true">00:00:08:12</span>
-            </div>
-            <div class="scene scene-light">
-              <div class="figure" aria-hidden="true">
-                <div class="head"><div class="hair"></div></div>
-                <div class="shoulders"></div>
-              </div>
-              <p class="burn">
-                <span class="en">Even on a white wall.</span>
-                <span class="fa" lang="fa" dir="rtl">حتی روی دیوار روشن.</span>
-              </p>
-              <span class="tc" aria-hidden="true">00:00:11:04</span>
-            </div>
-            <div class="lb top" aria-hidden="true"></div>
-            <div class="lb bot" aria-hidden="true"></div>
-            <span class="demo-tag">Caption demo</span>
-          </div>
-          <p class="demo-note">White type on the dark frame. Black type on the light one. No box behind the words — including the Farsi line, set right to left.</p>
-        </div>
+      <div class="wrap">
+        <h1 id="hero-title">One editor for your <span class="hl">captions</span>, Shorts and YouTube recuts.</h1>
+        <p class="sub">Tight pacing, clean audio and readable captions in English or Farsi. Tell me your deadline and I'll say yes or no up front.</p>
+        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Hire Me on Upwork</a>
       </div>
     </section>
 
-    <!-- EDIT COPY: services -->
-    <section class="section" aria-labelledby="services-title" style="padding-top: 0">
-      <div class="shell">
-        <header class="sec-head" data-reveal>
-          <p class="eyebrow"><span class="key">01</span> — Services</p>
-          <h2 id="services-title">What I cut.</h2>
-        </header>
-        <div class="service-grid">
-          <article>
-            <p class="num">01</p>
-            <h3>Adaptive captions</h3>
-            <p>Black or white, picked from the background, so a line stays readable on a night street or a white wall. Your font, set where it will not cover the face.</p>
-          </article>
-          <article>
-            <p class="num">02</p>
-            <h3>English and Farsi</h3>
-            <p>Persian captions run right to left, alone or beneath the English. The pair stays aligned, and the color still flips with the picture.</p>
-          </article>
-          <article>
-            <p class="num">03</p>
-            <h3>Cinematic recuts</h3>
-            <p>A voice-over or a script, cut against B-roll that matches what is being said. Cuts land on the voice. Wide shots can be reframed to 9:16, and shaky inserts steadied.</p>
-          </article>
-          <article>
-            <p class="num">04</p>
-            <h3>Clean audio</h3>
-            <p>The voice, cleaned and leveled for a phone at about -14 LUFS, plus a music bed only when the picture needs one.</p>
-          </article>
-        </div>
-        <p class="audience">For creators, coaches, voice actors, podcasters, and small brands posting Reels, TikToks, and Shorts.</p>
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 id="work-title">Recent work</h2>
+        <ul class="chips" id="chips"></ul>
+        <p class="note" id="work-note" hidden>More work in this category is coming soon.</p>
+        <div class="grid" id="grid"></div>
       </div>
     </section>
 
-    <section class="section" id="work" aria-labelledby="work-title" style="padding-top: 0">
-      <div class="shell">
-        <header class="sec-head" data-reveal>
-          <p class="eyebrow"><span class="key">02</span> — Work</p>
-          <h2 id="work-title">Sample cuts.</h2>
-          <p class="lede">Spec pieces, labeled as sample projects. Each card is a slot for an unlisted video. The still is a stand-in. The two sentences are the problem and the cut.</p>
-        </header>
-        <div class="tabstrip" id="tabstrip" role="toolbar" aria-label="Filter sample projects"></div>
-        <div class="copy-row">
-          <p class="copy-label">Proposal link</p>
-          <p class="url" id="proposal-url"></p>
-          <button type="button" class="copy-btn" id="copy-active">Copy link to this category</button>
+    <section class="safe" aria-labelledby="safe-title">
+      <div class="wrap">
+        <h2 id="safe-title">Start small, pay safely</h2>
+        <div class="points">
+          <p>One video first. Begin with a single fixed-price milestone. Upwork holds the payment until you approve the cut.</p>
+          <p>Scope in writing. Length, delivery date and 2 revision rounds are in my proposal before you accept.</p>
+          <p>Everything in one place. Files, messages and payment stay on Upwork.</p>
         </div>
-        <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
-        <p class="work-count" id="work-count" aria-live="polite"></p>
-        <div class="grid-cards" id="portfolio-grid"></div>
-        <p class="empty" id="work-empty" hidden>Nothing in this category yet. Add an item with this category in the portfolio array.</p>
+        <p class="price-line">Starting at $15 for captions, $45 for short-form edits and $85 for cinematic recuts.</p>
+        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Hire Me on Upwork</a>
       </div>
     </section>
 
-    <section class="section" id="compare" aria-labelledby="compare-title" style="padding-top: 0">
-      <div class="shell">
-        <header class="sec-head" data-reveal>
-          <p class="eyebrow"><span class="key">03</span> — Compare</p>
-          <h2 id="compare-title">Raw vs final cut.</h2>
-          <p class="lede">Same frame. Drag from the flat take to the grade, the letterbox, and the caption. This pair is a marked sample until a real still is swapped in.</p>
-        </header>
-        <div class="compare" id="compare-stage">
-          <img id="compare-after" src="assets/final.svg" alt="Final cut sample, with English and Farsi captions" width="1600" height="900">
-          <div class="before" id="compare-before-clip" style="clip-path: inset(0 46% 0 0)">
-            <img id="compare-before" src="assets/raw.svg" alt="" width="1600" height="900">
-          </div>
-          <div class="handle" id="compare-handle" style="left: 54%"></div>
-          <span class="tag left">Raw</span>
-          <span class="tag right">Final cut</span>
-          <span class="tag sample" id="compare-flag">Sample</span>
-          <label class="sr-only" for="compare-range">Raw versus final cut</label>
-          <input id="compare-range" type="range" min="0" max="100" value="54">
-        </div>
-        <p class="hint">Drag the bar, or focus it and use the arrow keys.</p>
-      </div>
-    </section>
-
-    <!-- EDIT COPY: process -->
-    <section class="section" id="process" aria-labelledby="process-title" style="padding-top: 0">
-      <div class="shell">
-        <header class="sec-head" data-reveal>
-          <p class="eyebrow"><span class="key">04</span> — Process</p>
-          <h2 id="process-title">The job, in three steps.</h2>
-        </header>
-        <div class="steps">
-          <article class="glass step">
-            <i data-lucide="folder-up" class="icon"></i>
-            <p class="num">01</p>
-            <h3>Send the footage</h3>
-            <p>Raw clips, the voice-over or script, and one style reference. A Google Drive or Frame.io link in the Upwork chat is enough.</p>
-          </article>
-          <article class="glass step">
-            <i data-lucide="clapperboard" class="icon"></i>
-            <p class="num">02</p>
-            <h3>First cut in 24–48h</h3>
-            <p><span data-turnaround>24–48h for captions</span>. A full edit arrives on the day we put in the Upwork contract — usually a few days, not a vague soon.</p>
-          </article>
-          <article class="glass step">
-            <i data-lucide="check" class="icon"></i>
-            <p class="num">03</p>
-            <h3>Revisions and delivery</h3>
-            <p>Edits include 2 revision rounds. Captions include 1 round of text fixes. The final file comes back through the same Drive or Frame.io link.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- EDIT COPY: hire with the risk covered -->
-    <section class="section" id="why" aria-labelledby="why-title" style="padding-top: 0">
-      <div class="shell">
-        <header class="sec-head" data-reveal>
-          <p class="eyebrow"><span class="key">05</span> — Upwork</p>
-          <h2 id="why-title">Hire with the risk covered</h2>
-        </header>
-        <div class="why-grid">
-          <article class="glass">
-            <i data-lucide="shield-check" class="icon"></i>
-            <h3>Escrow protects your money.</h3>
-            <p>Fund a fixed-price milestone first. I'm paid when you approve the work.</p>
-          </article>
-          <article class="glass">
-            <i data-lucide="clapperboard" class="icon"></i>
-            <h3>Start with one video.</h3>
-            <p>Make your first job a single short video. You can judge my work before you order a batch.</p>
-          </article>
-          <article class="glass">
-            <i data-lucide="file-text" class="icon"></i>
-            <h3>Scope is written down.</h3>
-            <p>Every proposal lists length, delivery date and 2 revision rounds before you accept.</p>
-          </article>
-          <article class="glass">
-            <i data-lucide="folder" class="icon"></i>
-            <h3>Everything stays in one place.</h3>
-            <p>Files, messages and payment live on Upwork, with a record and Upwork's dispute process if something goes wrong.</p>
-          </article>
-          <article class="glass">
-            <i data-lucide="message-circle" class="icon"></i>
-            <h3>I'm new here, and I'll tell you that.</h3>
-            <!--
-              Placeholder for a future Job Success Score or first review.
-              When Upwork shows a real Job Success Score, or a client leaves a first review you have permission to quote, write that here.
-              Do not invent a score, a star rating, or a quote.
-            -->
-          </article>
-        </div>
-        <div class="end-cta">
-          <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="pricing" aria-labelledby="pricing-title" style="padding-top: 0">
-      <div class="shell">
-        <header class="sec-head" data-reveal>
-          <p class="eyebrow"><span class="key">06</span> — Pricing</p>
-          <h2 id="pricing-title">Straightforward packages.</h2>
-          <p class="lede">USD, listed so a job can be scoped before you message. The number in the Upwork contract is the number you pay.</p>
-        </header>
-        <p class="offer" id="launch-offer">Launch offer: the first 3 clients get 20% off any package, in exchange for an honest Upwork review.</p>
-        <div class="price-grid" id="pricing-grid"></div>
-        <p class="fine">Prices in USD. A Reel that needs a recut, captions, and a clean voice is quoted on Upwork before I start. Farsi or bilingual captions are +$5 on the captions package.</p>
-        <div class="end-cta">
-          <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
-          <a class="text-link" data-upwork="reviews">View my Upwork reviews <i data-lucide="arrow-up-right"></i></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- EDIT COPY: about. Keep the first paragraph as the honest bio. -->
-    <section class="section" id="about" aria-labelledby="about-title" style="padding-top: 0">
-      <div class="shell about-grid">
-        <figure class="portrait">
-          <div class="portrait-frame">
-            <div class="edge" aria-hidden="true"></div>
-            <div class="portrait-slot" id="portrait-slot">
-              <div>
-                <p class="eyebrow">Photo</p>
-                <p>A portrait will sit here.</p>
-              </div>
-            </div>
-            <div class="edge" aria-hidden="true"></div>
-          </div>
-          <figcaption>Rastin · Fredericton, NB</figcaption>
-        </figure>
-        <div class="about-copy">
-          <p class="eyebrow"><span class="key">07</span> — About</p>
-          <h2 id="about-title">A new editor.</h2>
-          <p>I'm Rastin, a video editor at the start of my career. I'm building my portfolio one video at a time. I work in English and Farsi, I answer messages quickly, I fix what you flag, and I'd like to cut your next video.</p>
-          <p class="muted">I'm based in Fredericton, New Brunswick, and I work remotely with English-speaking clients. I cut in Premiere Pro, After Effects, DaVinci Resolve, and CapCut.</p>
-          <div class="end-cta">
-            <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EDIT COPY: FAQ answers. The turnaround phrase is filled from SITE.turnaround. -->
-    <section class="section" id="faq" aria-labelledby="faq-title" style="padding-top: 0">
-      <div class="shell">
-        <header class="sec-head" data-reveal>
-          <p class="eyebrow"><span class="key">08</span> — FAQ</p>
-          <h2 id="faq-title">Before you hire.</h2>
-        </header>
-        <div class="faq">
-          <details open>
-            <summary>How fast is the turnaround?</summary>
-            <p><span data-turnaround>24–48h for captions</span>. Short-form edits and cinematic recuts usually take a few days, depending on the length and how many clips you send. The date is written into the Upwork contract before I start.</p>
-          </details>
-          <details>
-            <summary>How do revisions work?</summary>
-            <p>Edits include 2 revision rounds. Captions include 1 round of text fixes — wording, spelling, and line breaks. Send a round as one set of notes. If we need more than that, it is a new milestone on Upwork, agreed before I start.</p>
-          </details>
-          <details>
-            <summary>Can you caption in Farsi?</summary>
-            <p>Yes. I work in English and Farsi. Persian captions are set right to left, on their own or with the English. Adaptive black and white is included with captions. Farsi or a bilingual pair is +$5 on the captions package.</p>
-          </details>
-          <details>
-            <summary>Can you use clips from movies?</summary>
-            <p>Clips from commercial films and TV shows are copyrighted. Send footage you have the rights to. When a shot needs to be licensed, I use what you supply or a royalty-free clip, and I flag the risk before I cut anything that looks like a problem.</p>
-          </details>
-          <details>
-            <summary>What should I send?</summary>
-            <p>The raw clips, the voice-over or the script, and one video that shows the style you want. A Google Drive or Frame.io link is enough. Tell me the platform — Reel, TikTok, or YouTube Short — and if any line has to be exact.</p>
-          </details>
-          <details>
-            <summary>How do I pay?</summary>
-            <p>Payment is on Upwork only. The price, the revision rounds, and the delivery date go in the contract before I start.</p>
-          </details>
-        </div>
+    <section class="about" aria-label="About">
+      <div class="wrap">
+        <p>I'm Rastin, a video editor who captions in English and Farsi. I'm new on Upwork, so a small first job is a low-risk way to check my work.</p>
+        <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Hire Me on Upwork</a>
+        <p class="legal">© RastinTJ</p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer" id="hire">
-    <div class="filmbar" aria-hidden="true"></div>
-    <div class="shell footer-inner">
-      <p class="eyebrow">Upwork</p>
-      <h2>Hire me for the next cut.</h2>
-      <p class="muted measure" style="margin-top: 0.8rem">Tell me your deadline in your Upwork message and I'll say yes or no up front.</p>
-      <div class="end-cta">
-        <a class="btn btn-gold" data-upwork="profile">Hire Me on Upwork</a>
-        <a class="text-link" data-upwork="reviews">View my Upwork reviews <i data-lucide="arrow-up-right"></i></a>
-      </div>
-      <div class="footer-meta">
-        <p>Fredericton, NB, Canada · Remote · English-speaking clients</p>
-        <p>© 2026 RastinTJ</p>
-      </div>
-    </div>
-    <div class="filmbar" aria-hidden="true"></div>
-  </footer>
-
-  <dialog class="lb" id="lightbox" aria-labelledby="lightbox-title">
-    <div class="lb-center">
-      <div class="lb-panel">
-        <button type="button" class="lb-close" data-close aria-label="Close"><i data-lucide="x"></i></button>
-        <p class="eyebrow" id="lightbox-kicker">Sample project</p>
-        <h2 id="lightbox-title"></h2>
-        <div id="lightbox-stage"></div>
-        <p id="lightbox-summary"></p>
-      </div>
-    </div>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <button type="button" class="close" data-close>Close</button>
+    <h2 id="viewer-title"></h2>
+    <div id="viewer-stage"></div>
   </dialog>
+  <noscript>
+    <p class="wrap">JavaScript is off, so the work samples will not load. The Upwork links still work.</p>
+  </noscript>
 
-  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script>
     /**
      * SITE is the config. Edit this object.
@@ -1647,22 +603,15 @@
       ]
     };
 
-    const CATEGORIES = [
+    const CHIPS = [
       { id: "all", label: "All" },
-      { id: "youtube", label: "YouTube & Talking Head" },
-      { id: "shorts", label: "Short-Form (9:16)" },
-      { id: "ads", label: "Ads & Commercials" },
-      { id: "podcasts", label: "Podcasts & Explainers" },
+      { id: "shorts", label: "Shorts" },
+      { id: "youtube", label: "YouTube" },
+      { id: "ads", label: "Ads" },
+      { id: "podcasts", label: "Podcasts" },
       { id: "captions", label: "Captions" }
     ];
-    const CATEGORY_SHORT = {
-      youtube: "YouTube",
-      shorts: "Short-form",
-      ads: "Ads",
-      podcasts: "Podcasts",
-      captions: "Captions"
-    };
-    const CATEGORY_ALIASES = {
+    const ALIASES = {
       all: "all",
       youtube: "youtube",
       "talking-head": "youtube",
@@ -1685,537 +634,245 @@
       caption: "captions",
       farsi: "captions"
     };
-    const LOOKS = new Set(["interview", "desk", "wall", "night", "amber", "highkey", "podcast"]);
 
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let lastFocus = null;
-    let compareHint = null;
-
-    function safeHttp(url) {
-      const value = String(url || "").trim();
+    function upworkUrl() {
+      const value = String(SITE.upworkProfileUrl || "").trim();
       if (/^https:\/\//i.test(value)) return value;
       return "https://www.upwork.com/freelancers/~REPLACE_ME";
+    }
+
+    function chipHref(id) {
+      const url = new URL(location.href);
+      url.hash = "work";
+      url.search = "";
+      url.searchParams.set("category", id);
+      return url.pathname + url.search + url.hash;
+    }
+
+    function parseVideo(item) {
+      const raw = String(item.videoId || item.src || "").trim();
+      const youtube = raw.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+      if (youtube) return { type: "youtube", id: youtube[1] };
+      const vimeo = raw.match(/vimeo\.com\/(?:video\/)?(\d{6,12})/);
+      if (vimeo) return { type: "vimeo", id: vimeo[1] };
+      if (item.provider === "file" && (item.src || /\.(mp4|webm|mov)(\?|#|$)/i.test(raw))) {
+        return { type: "file", src: item.src || raw };
+      }
+      if (item.provider === "vimeo" && /^\d{6,12}$/.test(raw)) return { type: "vimeo", id: raw };
+      if (/^[A-Za-z0-9_-]{11}$/.test(raw)) return { type: "youtube", id: raw };
+      return { type: "empty" };
     }
 
     function isPortrait(aspect) {
       return String(aspect || "").replace(/\s/g, "").startsWith("9");
     }
 
-    function categoryName(id) {
-      const found = CATEGORIES.find((item) => item.id === id);
-      return found ? found.label : id;
+    function requestedCategory() {
+      const params = new URLSearchParams(location.search);
+      const raw = (params.get("category") || params.get("filter") || "").toLowerCase().trim();
+      if (!raw) return { id: "all", known: false };
+      if (Object.prototype.hasOwnProperty.call(ALIASES, raw)) return { id: ALIASES[raw], known: true };
+      return { id: "all", known: false };
     }
 
-    function publicUrl(id) {
-      const url = new URL(location.href);
-      url.search = "";
-      url.hash = id === "all" ? "" : "work";
-      if (id !== "all") url.searchParams.set("category", id);
-      return url.toString();
+    function compareCard() {
+      return {
+        kind: "compare",
+        category: "captions",
+        title: "Before and after",
+        sample: SITE.compare && SITE.compare.sample !== false
+      };
     }
 
-    function writeUrl(id) {
-      const url = new URL(location.href);
-      url.searchParams.delete("filter");
-      if (id === "all") url.searchParams.delete("category");
-      else url.searchParams.set("category", id);
-      history.replaceState(null, "", url);
-    }
-
-    function copyText(text) {
-      if (navigator.clipboard && window.isSecureContext) {
-        return navigator.clipboard.writeText(text);
+    function cardsFor(id) {
+      const videos = (SITE.portfolio || []).filter((item) => id === "all" || item.category === id);
+      const cards = videos.map((item) => item);
+      if (id === "captions" && SITE.compare && (SITE.compare.after || SITE.compare.before)) {
+        cards.unshift(compareCard());
       }
-      return new Promise((resolve, reject) => {
-        const area = document.createElement("textarea");
-        area.value = text;
-        area.setAttribute("readonly", "");
-        area.style.position = "fixed";
-        area.style.left = "-9999px";
-        document.body.appendChild(area);
-        area.select();
-        try {
-          document.execCommand("copy") ? resolve() : reject(new Error("copy"));
-        } catch (error) {
-          reject(error);
-        }
-        area.remove();
-      });
+      return cards;
     }
 
-    function copyLink(url, button) {
-      const status = document.getElementById("copy-status");
-      copyText(url).then(() => {
-        status.textContent = "Copied the category link.";
-        if (button.id === "copy-active") {
-          button.textContent = "Copied";
-          window.setTimeout(() => {
-            button.textContent = "Copy link to this category";
-          }, 1600);
-        } else {
-          const label = button.dataset.label || button.getAttribute("aria-label");
-          button.dataset.label = label;
-          button.classList.add("is-copied");
-          button.setAttribute("aria-label", "Copied");
-          window.setTimeout(() => {
-            button.classList.remove("is-copied");
-            button.setAttribute("aria-label", button.dataset.label);
-          }, 1600);
-        }
-      }).catch(() => {
-        status.textContent = "Could not copy automatically. The proposal link is selected — press Ctrl or Command and C.";
-        const node = document.getElementById("proposal-url");
-        const range = document.createRange();
-        range.selectNodeContents(node);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-      });
-    }
-
-    function applyConfig() {
-      document.querySelectorAll("[data-upwork]").forEach((link) => {
-        const which = link.getAttribute("data-upwork");
-        link.href = safeHttp(which === "reviews" ? SITE.upworkReviewsUrl : SITE.upworkProfileUrl);
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-      });
-      document.querySelectorAll("[data-turnaround]").forEach((node) => {
-        node.textContent = SITE.turnaround;
-      });
-      const trust = document.getElementById("trust");
-      trust.replaceChildren();
-      SITE.trust.forEach((text) => {
-        const li = document.createElement("li");
-        li.textContent = text;
-        trust.append(li);
-      });
-      const offer = document.getElementById("launch-offer");
-      if (offer) offer.textContent = SITE.launchOffer;
-      const before = document.getElementById("compare-before");
-      const after = document.getElementById("compare-after");
-      if (SITE.compare.before) before.src = SITE.compare.before;
-      if (SITE.compare.after) after.src = SITE.compare.after;
-      const flag = document.getElementById("compare-flag");
-      if (flag) flag.hidden = SITE.compare.sample === false;
-      if (SITE.portrait) {
-        const slot = document.getElementById("portrait-slot");
-        slot.classList.add("has-photo");
-        slot.replaceChildren();
-        const img = document.createElement("img");
-        img.src = SITE.portrait;
-        img.alt = "Portrait of Rastin";
-        slot.append(img);
-      }
-      if (SITE.siteUrl && !SITE.siteUrl.includes("YOUR_USERNAME")) {
-        const base = SITE.siteUrl.replace(/\/$/, "");
-        const canon = document.querySelector('link[rel="canonical"]');
-        if (canon) canon.href = base + "/";
-        const set = (selector, value) => {
-          const el = document.querySelector(selector);
-          if (el) el.setAttribute("content", value);
-        };
-        set('meta[property="og:url"]', base + "/");
-        set('meta[property="og:image"]', base + "/assets/og.png");
-        set('meta[name="twitter:image"]', base + "/assets/og.png");
-      }
-    }
-
-    function renderPricing() {
-      const root = document.getElementById("pricing-grid");
-      root.replaceChildren();
-      SITE.pricing.forEach((item) => {
-        const card = document.createElement("article");
-        card.className = "glass price-card" + (item.featured ? " is-featured" : "");
-        if (item.featured) {
-          const kicker = document.createElement("p");
-          kicker.className = "eyebrow";
-          kicker.textContent = "Entry point";
-          card.append(kicker);
-        }
-        const title = document.createElement("h3");
-        title.textContent = item.name;
-        const price = document.createElement("p");
-        price.className = "price";
-        price.append(document.createTextNode(item.price));
-        const unit = document.createElement("span");
-        unit.textContent = item.unit;
-        price.append(unit);
-        card.append(title, price);
-        if (item.pack) {
-          const pack = document.createElement("p");
-          pack.className = "pack";
-          pack.textContent = item.pack;
-          card.append(pack);
-        }
-        const list = document.createElement("ul");
-        item.points.forEach((point) => {
-          const li = document.createElement("li");
-          li.textContent = point;
-          list.append(li);
-        });
-        card.append(list);
-        root.append(card);
-      });
-    }
-
-    function burnLine(item) {
-      if (!item.caption && !item.captionFa) return null;
-      const burn = document.createElement("p");
-      burn.className = "burn" + (item.faLead ? " fa-lead" : "");
-      const addFa = () => {
+    function addCaption(parent, item) {
+      const cap = document.createElement("p");
+      cap.className = "cap";
+      const fa = () => {
         if (!item.captionFa) return;
-        const fa = document.createElement("span");
-        fa.className = "fa";
-        fa.lang = "fa";
-        fa.dir = "rtl";
-        fa.textContent = item.captionFa;
-        burn.append(fa);
+        const node = document.createElement("span");
+        node.className = "fa";
+        node.lang = "fa";
+        node.dir = "rtl";
+        node.textContent = item.captionFa;
+        cap.append(node);
       };
-      const addEn = () => {
+      const en = () => {
         if (!item.caption) return;
-        const en = document.createElement("span");
-        en.className = "en";
-        en.textContent = item.caption;
-        burn.append(en);
+        const node = document.createElement("span");
+        node.textContent = item.caption;
+        cap.append(node);
       };
-      if (item.faLead) {
-        addFa();
-        addEn();
-      } else {
-        addEn();
-        addFa();
-      }
-      return burn;
+      if (item.faLead) { fa(); en(); } else { en(); fa(); }
+      if (cap.childNodes.length) parent.append(cap);
     }
 
-    function renderPortfolio() {
-      const grid = document.getElementById("portfolio-grid");
+    function renderChips(active) {
+      const list = document.getElementById("chips");
+      list.replaceChildren();
+      CHIPS.forEach((chip) => {
+        const li = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = chipHref(chip.id);
+        link.textContent = chip.label;
+        link.dataset.category = chip.id;
+        if (chip.id === active) link.setAttribute("aria-current", "true");
+        li.append(link);
+        list.append(li);
+      });
+    }
+
+    function renderGrid(active) {
+      const note = document.getElementById("work-note");
+      let cards = cardsFor(active);
+      const empty = active !== "all" && cards.length === 0;
+      if (empty) {
+        cards = cardsFor("all");
+        note.hidden = false;
+      } else {
+        note.hidden = true;
+      }
+      cards = cards.slice(0, 6);
+      const grid = document.getElementById("grid");
       grid.replaceChildren();
-      SITE.portfolio.forEach((item) => {
+      cards.forEach((item) => {
         const article = document.createElement("article");
         article.className = "card";
-        article.dataset.item = "true";
-        article.dataset.category = item.category;
         const button = document.createElement("button");
         button.type = "button";
-        button.className = "poster-btn";
-        button.setAttribute("aria-label", "Play sample: " + item.title);
-        button.addEventListener("click", () => openLightbox(item));
-        const stage = document.createElement("div");
-        stage.className = "stage";
-        if (item.poster) {
+        button.className = "thumb";
+        button.setAttribute("aria-label", (item.kind === "compare" ? "View " : "Play ") + item.title);
+        const playable = item.kind === "compare" ? false : parseVideo(item).type !== "empty";
+        const showSample = item.kind === "compare" ? item.sample : !playable;
+        if (showSample) {
+          const badge = document.createElement("span");
+          badge.className = "badge";
+          badge.textContent = "Sample project";
+          button.append(badge);
+        }
+        if (item.kind === "compare") {
           const img = document.createElement("img");
-          img.className = "poster-img";
+          img.src = (SITE.compare && SITE.compare.after) || "assets/final.svg";
+          img.alt = "";
+          button.append(img);
+        } else if (item.poster) {
+          const img = document.createElement("img");
           img.src = item.poster;
           img.alt = "";
-          img.loading = "lazy";
-          stage.append(img);
-          if (item.sample !== false) {
-            const badge = document.createElement("span");
-            badge.className = "badge";
-            badge.textContent = "Sample project";
-            stage.append(badge);
-          }
+          button.append(img);
         } else {
-          const fit = document.createElement("div");
-          fit.className = "fit" + (isPortrait(item.aspect) ? " is-portrait" : "");
-          const look = document.createElement("div");
-          const name = LOOKS.has(item.look) ? item.look : "interview";
-          look.className = "look look-" + name + " tone-" + (item.tone === "light" ? "light" : "dark");
-          if (item.sample !== false) {
-            const badge = document.createElement("span");
-            badge.className = "badge";
-            badge.textContent = "Sample project";
-            look.append(badge);
-          }
-          const line = burnLine(item);
-          if (line) look.append(line);
-          fit.append(look);
-          stage.append(fit);
+          const still = document.createElement("div");
+          still.className = "still" + (item.tone === "light" ? " tone-light" : " tone-dark");
+          still.dataset.look = item.look || "desk";
+          addCaption(still, item);
+          button.append(still);
         }
-        const play = document.createElement("span");
-        play.className = "play";
-        play.setAttribute("aria-hidden", "true");
-        const icon = document.createElement("i");
-        icon.dataset.lucide = "play";
-        play.append(icon);
-        stage.append(play);
-        button.append(stage);
-        const body = document.createElement("div");
-        body.className = "card-body";
-        const meta = document.createElement("p");
-        meta.className = "card-meta";
-        const cat = document.createElement("span");
-        cat.textContent = CATEGORY_SHORT[item.category] || item.category;
-        const aspect = document.createElement("span");
-        aspect.textContent = item.aspect;
-        meta.append(cat, aspect);
+        if (item.kind !== "compare") {
+          const play = document.createElement("span");
+          play.className = "play";
+          play.setAttribute("aria-hidden", "true");
+          button.append(play);
+        }
+        button.addEventListener("click", () => openViewer(item));
         const title = document.createElement("h3");
         title.textContent = item.title;
-        const summary = document.createElement("p");
-        summary.className = "summary";
-        summary.textContent = item.summary;
-        body.append(meta, title, summary);
-        article.append(button, body);
+        article.append(button, title);
         grid.append(article);
       });
     }
 
-    function parseVideo(item) {
-      const raw = String(item.videoId || item.src || "").trim();
-      const youtube = raw.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
-      if (youtube) return { provider: "youtube", id: youtube[1], src: "" };
-      const vimeo = raw.match(/vimeo\.com\/(?:video\/)?(\d{6,12})/);
-      if (vimeo) return { provider: "vimeo", id: vimeo[1], src: "" };
-      if (item.provider === "file" || /\.(mp4|webm|mov)(\?|#|$)/i.test(raw)) {
-        return { provider: "file", id: "", src: item.src || raw };
-      }
-      if (item.provider === "vimeo") return { provider: "vimeo", id: raw, src: "" };
-      return { provider: item.provider || "youtube", id: raw, src: item.src || "" };
-    }
-
-    function mountMedia(item) {
-      const stage = document.getElementById("lightbox-stage");
+    function openViewer(item) {
+      const dialog = document.getElementById("viewer");
+      const stage = document.getElementById("viewer-stage");
+      const title = document.getElementById("viewer-title");
+      title.textContent = item.title || "Work";
       stage.replaceChildren();
-      const parsed = parseVideo(item);
-      const tall = isPortrait(item.aspect);
-      const wrap = document.createElement("div");
-      wrap.className = "lb-media" + (tall ? " is-tall" : " is-wide");
-      const autoplay = reduceMotion ? "0" : "1";
-      let framed = false;
-      if (parsed.provider === "youtube" && /^[A-Za-z0-9_-]{11}$/.test(parsed.id)) {
-        const frame = document.createElement("iframe");
-        frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(parsed.id) + "?rel=0&modestbranding=1&autoplay=" + autoplay;
-        frame.title = item.title || "Video";
-        frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-        frame.allowFullscreen = true;
-        frame.referrerPolicy = "strict-origin-when-cross-origin";
-        wrap.append(frame);
-        framed = true;
-      } else if (parsed.provider === "vimeo" && /^\d{6,12}$/.test(parsed.id)) {
-        const frame = document.createElement("iframe");
-        frame.src = "https://player.vimeo.com/video/" + encodeURIComponent(parsed.id) + "?autoplay=" + autoplay;
-        frame.title = item.title || "Video";
-        frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-        frame.allowFullscreen = true;
-        wrap.append(frame);
-        framed = true;
-      } else if (parsed.provider === "file" && parsed.src) {
-        const video = document.createElement("video");
-        video.controls = true;
-        video.playsInline = true;
-        video.src = parsed.src;
-        if (item.poster) video.poster = item.poster;
-        wrap.append(video);
-        framed = true;
+      dialog.classList.toggle("wide", item.kind === "compare" || (item.kind !== "compare" && !isPortrait(item.aspect)));
+      if (item.kind === "compare") {
+        const pair = document.createElement("div");
+        pair.className = "pair";
+        [["Raw", SITE.compare.before], ["Final", SITE.compare.after]].forEach(([label, src]) => {
+          if (!src) return;
+          const figure = document.createElement("figure");
+          const img = document.createElement("img");
+          img.src = src;
+          img.alt = label + " frame";
+          const caption = document.createElement("figcaption");
+          caption.textContent = label;
+          figure.append(img, caption);
+          pair.append(figure);
+        });
+        stage.append(pair);
+      } else {
+        const parsed = parseVideo(item);
+        const tall = isPortrait(item.aspect);
+        if (parsed.type === "youtube") {
+          const frame = document.createElement("iframe");
+          frame.className = "frame" + (tall ? " tall" : "");
+          frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(parsed.id) + "?rel=0&modestbranding=1";
+          frame.title = item.title;
+          frame.allow = "encrypted-media; picture-in-picture; fullscreen";
+          frame.allowFullscreen = true;
+          frame.referrerPolicy = "strict-origin-when-cross-origin";
+          stage.append(frame);
+        } else if (parsed.type === "vimeo") {
+          const frame = document.createElement("iframe");
+          frame.className = "frame" + (tall ? " tall" : "");
+          frame.src = "https://player.vimeo.com/video/" + encodeURIComponent(parsed.id);
+          frame.title = item.title;
+          frame.allow = "encrypted-media; picture-in-picture; fullscreen";
+          frame.allowFullscreen = true;
+          stage.append(frame);
+        } else if (parsed.type === "file") {
+          const video = document.createElement("video");
+          video.className = "frame" + (tall ? " tall" : "");
+          video.controls = true;
+          video.playsInline = true;
+          video.preload = "metadata";
+          video.src = parsed.src;
+          if (item.poster) video.poster = item.poster;
+          stage.append(video);
+        } else {
+          const p = document.createElement("p");
+          p.className = "empty-slot";
+          p.textContent = "This sample will play here once a video id is added.";
+          stage.append(p);
+        }
       }
-      if (!framed) {
-        const slate = document.createElement("div");
-        slate.className = "slate";
-        const kicker = document.createElement("p");
-        kicker.className = "eyebrow";
-        kicker.textContent = item.kicker || "Sample project";
-        const heading = document.createElement("p");
-        heading.className = "slate-h";
-        heading.textContent = item.slateTitle || "Video not in this slot yet.";
-        slate.append(kicker, heading);
-        wrap.append(slate);
-      }
-      stage.append(wrap);
-      document.getElementById("lightbox").classList.toggle("is-tall", tall);
-    }
-
-    function openLightbox(item) {
-      lastFocus = document.activeElement;
-      document.getElementById("lightbox-kicker").textContent = item.kicker || "Sample project";
-      document.getElementById("lightbox-title").textContent = item.title || "Video";
-      document.getElementById("lightbox-summary").textContent = item.summary || "";
-      mountMedia(item);
-      const dialog = document.getElementById("lightbox");
       if (!dialog.open) dialog.showModal();
-      const close = dialog.querySelector("[data-close]");
-      if (close) close.focus();
     }
 
-    function selectCategory(id, options) {
-      const opts = options || {};
-      document.querySelectorAll("[data-item]").forEach((card) => {
-        card.hidden = id !== "all" && card.dataset.category !== id;
-      });
-      document.querySelectorAll(".tab").forEach((tab) => {
-        const on = tab.dataset.category === id;
-        tab.setAttribute("aria-pressed", on ? "true" : "false");
-        tab.tabIndex = on ? 0 : -1;
-      });
-      const visible = [...document.querySelectorAll("[data-item]")].filter((card) => !card.hidden).length;
-      const label = categoryName(id);
-      const count = document.getElementById("work-count");
-      const noun = visible === 1 ? "1 sample slot" : visible + " sample slots";
-      count.textContent = id === "all" ? noun : noun + " · " + label;
-      document.getElementById("work-empty").hidden = visible !== 0;
-      const url = publicUrl(id);
-      document.getElementById("proposal-url").textContent = url;
-      const copy = document.getElementById("copy-active");
-      copy.dataset.url = url;
-      copy.setAttribute("aria-label", id === "all" ? "Copy link to all work" : "Copy link to " + label);
-      if (opts.updateUrl) writeUrl(id);
-      const activeTab = document.querySelector('.tab[aria-pressed="true"]');
-      const strip = document.getElementById("tabstrip");
-      if (activeTab && strip) {
-        const left = activeTab.parentElement.offsetLeft - (strip.clientWidth - activeTab.parentElement.offsetWidth) / 2;
-        strip.scrollTo({ left: Math.max(0, left) });
-      }
-      if (opts.scroll) {
-        document.getElementById("work").scrollIntoView({ block: "start", behavior: reduceMotion ? "auto" : "smooth" });
-      }
-    }
-
-    function renderTabs() {
-      const strip = document.getElementById("tabstrip");
-      strip.replaceChildren();
-      const tabs = [];
-      CATEGORIES.forEach((cat, index) => {
-        const unit = document.createElement("div");
-        unit.className = "tab-unit";
-        const tab = document.createElement("button");
-        tab.type = "button";
-        tab.className = "tab";
-        tab.dataset.category = cat.id;
-        tab.id = "tab-" + cat.id;
-        tab.textContent = cat.label;
-        tab.setAttribute("aria-pressed", "false");
-        tab.tabIndex = -1;
-        tab.addEventListener("click", () => selectCategory(cat.id, { updateUrl: true }));
-        const copy = document.createElement("button");
-        copy.type = "button";
-        copy.className = "tab-copy";
-        const copyLabel = cat.id === "all" ? "Copy link to all work" : "Copy link to " + cat.label;
-        copy.setAttribute("aria-label", copyLabel);
-        copy.dataset.label = copyLabel;
-        const icon = document.createElement("i");
-        icon.dataset.lucide = "link";
-        copy.append(icon);
-        copy.addEventListener("click", () => copyLink(publicUrl(cat.id), copy));
-        unit.append(tab, copy);
-        strip.append(unit);
-        tabs.push(tab);
-        tab.addEventListener("keydown", (event) => {
-          if (!["ArrowRight", "ArrowLeft", "Home", "End"].includes(event.key)) return;
-          event.preventDefault();
-          let next = index;
-          if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
-          if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
-          if (event.key === "Home") next = 0;
-          if (event.key === "End") next = tabs.length - 1;
-          const target = document.querySelectorAll(".tab")[next];
-          target.focus();
-          selectCategory(target.dataset.category, { updateUrl: true });
-        });
-      });
-    }
-
-    function setCompare(pos) {
-      const value = Math.max(0, Math.min(100, Number(pos)));
-      document.getElementById("compare-before-clip").style.clipPath = "inset(0 " + (100 - value) + "% 0 0)";
-      document.getElementById("compare-handle").style.left = value + "%";
-      const range = document.getElementById("compare-range");
-      range.value = String(Math.round(value));
-      range.setAttribute("aria-valuetext", "Raw " + Math.round(value) + " percent, final cut " + Math.round(100 - value) + " percent");
-    }
-
-    function initCompare() {
-      const range = document.getElementById("compare-range");
-      setCompare(range.value);
-      range.addEventListener("input", () => {
-        if (compareHint) compareHint.kill();
-        setCompare(range.value);
-      });
-    }
-
-    function initMenu() {
-      const button = document.getElementById("menu-btn");
-      const menu = document.getElementById("mobile-menu");
-      const setOpen = (open) => {
-        button.setAttribute("aria-expanded", open ? "true" : "false");
-        menu.hidden = !open;
-        button.querySelector(".icon-menu").hidden = open;
-        button.querySelector(".icon-close").hidden = !open;
-      };
-      button.addEventListener("click", () => setOpen(button.getAttribute("aria-expanded") !== "true"));
-      menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setOpen(false)));
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") setOpen(false);
-      });
-    }
-
-    function initLightbox() {
-      const dialog = document.getElementById("lightbox");
-      dialog.querySelector("[data-close]").addEventListener("click", () => dialog.close());
-      dialog.addEventListener("click", (event) => {
-        const panel = dialog.querySelector(".lb-panel");
-        if (!panel.contains(event.target)) dialog.close();
-      });
-      dialog.addEventListener("close", () => {
-        document.getElementById("lightbox-stage").replaceChildren();
-        if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
-      });
-      document.getElementById("showreel-btn").addEventListener("click", () => {
-        openLightbox({
-          title: "Showreel",
-          kicker: "Showreel",
-          summary: "Captions, voice-over recuts, and clean audio.",
-          provider: SITE.showreel.provider,
-          videoId: SITE.showreel.id,
-          aspect: "16:9",
-          slateTitle: "Showreel not uploaded yet."
-        });
-      });
-    }
-
-    function initMotion() {
-      if (reduceMotion || !window.gsap || !window.ScrollTrigger) return;
-      gsap.registerPlugin(ScrollTrigger);
-      gsap.utils.toArray("[data-reveal]").forEach((el) => {
-        gsap.from(el, {
-          y: 18,
-          duration: 0.7,
-          ease: "power2.out",
-          clearProps: "transform",
-          immediateRender: false,
-          scrollTrigger: { trigger: el, start: "top 88%", once: true }
-        });
-      });
-      const state = { pos: 72 };
-      compareHint = gsap.to(state, {
-        pos: 46,
-        duration: 1.2,
-        ease: "power2.inOut",
-        scrollTrigger: { trigger: "#compare", start: "top 75%", once: true },
-        onUpdate: () => setCompare(state.pos)
-      });
-    }
-
-    applyConfig();
-    renderPricing();
-    renderTabs();
-    renderPortfolio();
-    initCompare();
-    initMenu();
-    initLightbox();
-    document.getElementById("copy-active").addEventListener("click", (event) => {
-      copyLink(event.currentTarget.dataset.url || publicUrl("all"), event.currentTarget);
+    document.querySelectorAll("[data-upwork]").forEach((link) => {
+      link.href = upworkUrl();
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
     });
-    const params = new URLSearchParams(location.search);
-    const requested = (params.get("category") || params.get("filter") || "all").toLowerCase().trim();
-    const known = Object.prototype.hasOwnProperty.call(CATEGORY_ALIASES, requested);
-    const initial = known ? CATEGORY_ALIASES[requested] : "all";
-    selectCategory(initial, {
-      updateUrl: true,
-      scroll: known && initial !== "all" && (params.has("category") || params.has("filter"))
+
+    const request = requestedCategory();
+    const active = request.known ? request.id : "all";
+    renderChips(active);
+    renderGrid(active);
+    if (request.known) {
+      const work = document.getElementById("work");
+      work.scrollIntoView({ block: "start", behavior: "auto" });
+    }
+
+    const dialog = document.getElementById("viewer");
+    dialog.querySelector("[data-close]").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
     });
-    if (window.lucide) lucide.createIcons();
-    try { initMotion(); } catch (error) { /* motion is optional */ }
+    dialog.addEventListener("close", () => {
+      document.getElementById("viewer-stage").replaceChildren();
+    });
   </script>
 </body>
 </html>
