@@ -23,14 +23,13 @@ Almost everything you will change often is the `const SITE = { ... }` object nea
 | What | Where |
 | --- | --- |
 | Upwork profile | `SITE.upworkUrl` (every button uses this; keep the placeholder until the real profile URL is pasted) |
-| Intro spots | `SITE.spotsLeft` (a number; the page prints “Spots left: N of 5”) |
 | Reply time | `SITE.replyTime` (leave `""`; the page prints “I reply within X” only when this is set) |
 | Photo | `SITE.photoUrl` (leave `""`; an avatar renders only when this is a path or URL) |
 | Testimonial | `SITE.testimonial` (`{ quote, name, link }`; the block renders only when `quote` is set) |
 | Before / after stills | `SITE.compare.before` and `SITE.compare.after` |
 | Portfolio | `SITE.portfolio` |
 
-The live headline is “Your first edited short video, from $10.” Only “$10” is the lime accent. Intro prices for the first 5 clients are written in the HTML: Test Cut $10, Short Edit $30, Caption Pack $40 for 5 videos.
+The live headline is “Short-form edits that keep viewers watching, from $10.” Only “$10” is the lime accent. Prices in the HTML are Test Cut $10, Short Edit $30, and Caption Pack $40 for 5 videos. A cinematic recut is a quote, starting at $60.
 
 Do not add testimonials, star counts, client names, logos, or view counts until they are real and you have permission to show them. The page leaves that section out on purpose.
 
@@ -44,16 +43,15 @@ upworkUrl: "https://www.upwork.com/freelancers/~YOUR_REAL_ID",
 
 Every “Start a $10 Test Cut on Upwork” button and the small Upwork link in the header use `SITE.upworkUrl`.
 
-### Intro spots, reply time, photo, testimonial
+### Reply time, photo, testimonial
 
 ```js
-spotsLeft: 5,
 replyTime: "",
 photoUrl: "",
 testimonial: { quote: "", name: "", link: "" },
 ```
 
-`spotsLeft` is how many of the first 5 intro spots are still open. Set `replyTime` to a short phrase such as `"a few hours"` only when you want “I reply within a few hours” on the page. Set `photoUrl` to an image path when you have a photo. Fill `testimonial` only with a real quote you have permission to show; leave `quote` empty and the page shows nothing there. Do not invent a review, a star rating, or a discount in exchange for a review.
+Set `replyTime` to a short phrase such as `"a few hours"` only when you want “I reply within a few hours” on the page. Set `photoUrl` to an image path when you have a photo. Fill `testimonial` only with a real quote you have permission to show; leave `quote` empty and the page shows nothing there. Do not invent a review, a star rating, a client count, or years of experience.
 
 ### Showreel
 
@@ -198,4 +196,4 @@ The same folder can sit on any other free static host (Vercel or Netlify’s fre
 - No review counts, stars, or “top rated.”
 - No client logos.
 - No view counts or other performance stats.
-- No claim of years of experience. The about paragraph is the honest one: a new editor, building the reel one video at a time.
+- No claim of years of experience, client counts, or review scores.
