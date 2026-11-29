@@ -23,13 +23,13 @@ Almost everything you will change often is the `const SITE = { ... }` object nea
 | What | Where |
 | --- | --- |
 | Upwork profile | `SITE.upworkUrl` (every button uses this; keep the placeholder until the real profile URL is pasted) |
-| Reply time | `SITE.replyTime` (leave `""`; the page prints “I reply within X” only when this is set) |
+| Reply time | `SITE.replyTime` (leave `""`; under the pricing intro the page prints “I reply within X.” only when this is set) |
 | Photo | `SITE.photoUrl` (leave `""`; an avatar renders only when this is a path or URL) |
 | Testimonial | `SITE.testimonial` (`{ quote, name, link }`; the block renders only when `quote` is set) |
 | Before / after stills | `SITE.compare.before` and `SITE.compare.after` |
 | Portfolio | `SITE.portfolio` |
 
-The live headline is “Short-form edits that keep viewers watching, from $10.” Only “$10” is the lime accent. Prices in the HTML are Test Cut $10, Short Edit $30, and Caption Pack $40 for 5 videos. A cinematic recut is a quote, starting at $60.
+The live headline is “Short-form video edits, captioned and ready to post.” Only the word “captioned” is the lime accent. Prices in the HTML are Test Cut $10, Short Edit $30, and Caption Pack $40 for 5 videos. Cinematic recuts start at $60 by quote.
 
 Do not add testimonials, star counts, client names, logos, or view counts until they are real and you have permission to show them. The page leaves that section out on purpose.
 
@@ -51,7 +51,7 @@ photoUrl: "",
 testimonial: { quote: "", name: "", link: "" },
 ```
 
-Set `replyTime` to a short phrase such as `"a few hours"` only when you want “I reply within a few hours” on the page. Set `photoUrl` to an image path when you have a photo. Fill `testimonial` only with a real quote you have permission to show; leave `quote` empty and the page shows nothing there. Do not invent a review, a star rating, a client count, or years of experience.
+Set `replyTime` to a short phrase such as `"a few hours"` only when you want “I reply within a few hours.” under the pricing intro. Set `photoUrl` to an image path when you have a photo. Fill `testimonial` only with a real quote you have permission to show; leave `quote` empty and the page shows nothing there. Do not invent a review, a star rating, a client count, or years of experience.
 
 ### Showreel
 

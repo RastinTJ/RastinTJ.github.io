@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RastinTJ — Short-form edits that keep viewers watching, from $10</title>
-  <meta name="description" content="Captioned vertical cuts, Shorts and YouTube recuts with tight pacing and clean audio. Fixed price, revisions included, and payment stays in escrow until you approve.">
+  <title>RastinTJ | Short-form video edits, captioned and ready to post</title>
+  <meta name="description" content="RastinTJ edits short-form video: captions, vertical edits, clean audio and cinematic recuts. Fixed prices from $10, hired through Upwork.">
   <meta name="author" content="RastinTJ">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0E0E11">
@@ -12,16 +12,16 @@
   <link rel="canonical" href="https://rastintj.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RastinTJ">
-  <meta property="og:title" content="RastinTJ — Short-form edits that keep viewers watching, from $10">
-  <meta property="og:description" content="Captioned vertical cuts, Shorts and YouTube recuts with tight pacing and clean audio. Fixed price, revisions included, and payment stays in escrow until you approve.">
+  <meta property="og:title" content="RastinTJ | Short-form video edits, captioned and ready to post">
+  <meta property="og:description" content="RastinTJ edits short-form video: captions, vertical edits, clean audio and cinematic recuts. Fixed prices from $10, hired through Upwork.">
   <meta property="og:url" content="https://rastintj.github.io/">
   <meta property="og:image" content="https://rastintj.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="RastinTJ — Captions that stay readable on any footage">
+  <meta property="og:image:alt" content="RastinTJ: Captions that stay readable on any footage">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="RastinTJ — Short-form edits that keep viewers watching, from $10">
-  <meta name="twitter:description" content="Captioned vertical cuts, Shorts and YouTube recuts with tight pacing and clean audio. Fixed price, revisions included, and payment stays in escrow until you approve.">
+  <meta name="twitter:title" content="RastinTJ | Short-form video edits, captioned and ready to post">
+  <meta name="twitter:description" content="RastinTJ edits short-form video: captions, vertical edits, clean audio and cinematic recuts. Fixed prices from $10, hired through Upwork.">
   <meta name="twitter:image" content="https://rastintj.github.io/assets/og.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -147,7 +147,10 @@
     }
     .card { overflow: hidden; }
     .offer { padding: 20px; }
-    .offer h3 { margin-bottom: 10px; }
+    .offer h3 { margin-bottom: 0; }
+    .offer .price { margin: 6px 0 10px; font-weight: 600; }
+    .intro { max-width: 60ch; margin: 0 0 24px; }
+    #reply-line { margin: -12px 0 24px; }
     .offer p, .after, .steps, .about p, .sub { max-width: 60ch; }
     .after { margin-top: 28px; }
     .after + .after { margin-top: 12px; }
@@ -314,16 +317,17 @@
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
-        <h1 id="hero-title">Short-form edits that keep viewers watching, from <span class="hl">$10</span>.</h1>
-        <p class="sub">Captioned vertical cuts, Shorts and YouTube recuts with tight pacing and clean audio. Fixed price, revisions included, and payment stays in escrow until you approve.</p>
+        <h1 id="hero-title">Short-form video edits, <span class="hl">captioned</span> and ready to post.</h1>
+        <p class="sub">Send your footage and a short brief. You get a paced, captioned vertical video with clean audio, and your payment stays in Upwork escrow until you approve it.</p>
         <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Start a $10 Test Cut on Upwork</a>
-        <p class="proof">Fixed price · Up to 2 revisions · Paid through Upwork</p>
+        <p class="proof">Fixed price | Up to 2 revisions | Paid through Upwork</p>
       </div>
     </section>
 
     <section class="work" id="work" aria-labelledby="work-title">
       <div class="wrap">
-        <h2 id="work-title">Recent work</h2>
+        <h2 id="work-title">Selected work</h2>
+        <p class="intro">Short-form edits, captions and recuts. Pick a category to see more.</p>
         <ul class="chips" id="chips"></ul>
         <p class="note" id="work-note" hidden>More work in this category is coming soon.</p>
         <div class="grid" id="grid"></div>
@@ -332,23 +336,28 @@
 
     <section class="offer" aria-labelledby="offer-title">
       <div class="wrap">
-        <h2 id="offer-title">Pricing</h2>
+        <h2 id="offer-title">Simple, fixed pricing</h2>
+        <p class="intro">Pick a package and send your footage. I confirm the scope and delivery date before you pay.</p>
+        <p class="reply" id="reply-line" hidden></p>
         <div class="offers">
           <article class="offer">
-            <h3>Test Cut — $10</h3>
+            <h3>Test Cut</h3>
+            <p class="price">$10</p>
             <p>One video, up to 30 seconds. Trim, pacing, captions and a music bed. 1 revision.</p>
           </article>
           <article class="offer">
-            <h3>Short Edit — $30</h3>
+            <h3>Short Edit</h3>
+            <p class="price">$30</p>
             <p>One video, up to 60 seconds. Cuts, captions, clean audio and music. 2 revisions.</p>
           </article>
           <article class="offer">
-            <h3>Caption Pack — $40 for 5 videos</h3>
-            <p>Captions on 5 videos you've already edited, up to 45 seconds each. 1 revision each.</p>
+            <h3>Caption Pack</h3>
+            <p class="price">$40 for 5 videos</p>
+            <p>Captions for 5 videos you've already edited, up to 45 seconds each. 1 revision per video.</p>
           </article>
         </div>
-        <p class="after">Need a cinematic recut? Message me for a quote, starting at $60.</p>
-        <p class="steps">Send your clip on Upwork → I send a fixed-price offer → you approve the edit, then payment is released.</p>
+        <p class="after">Cinematic recuts start at $60 by quote. Send me your voice-over and brief, and I'll reply with a price and timeline.</p>
+        <p class="steps">Send your footage, confirm scope and price on Upwork, then review your cut and request revisions.</p>
         <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Start a $10 Test Cut on Upwork</a>
       </div>
     </section>
@@ -356,15 +365,14 @@
     <section class="about" aria-label="About">
       <div class="wrap">
         <div id="about-extra"></div>
-        <p>I'm Rastin, a video editor focused on captions, Shorts and YouTube recuts. Start with a $10 Test Cut to see how I work on your footage.</p>
+        <p>I'm Rastin, a video editor focused on short-form content for creators and small businesses. I edit for pacing first, then add captions and clean audio so every video works with the sound off. Each project starts with a written scope, so you know the length, delivery date and revisions before you pay.</p>
         <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Start a $10 Test Cut on Upwork</a>
       </div>
     </section>
   </main>
   <footer class="site-foot">
     <div class="wrap">
-      <a class="btn" data-upwork href="https://www.upwork.com/freelancers/~REPLACE_ME">Start a $10 Test Cut on Upwork</a>
-      <p class="legal">© RastinTJ</p>
+      <p class="legal">© 2026 RastinTJ | Video editing for creators and small businesses | Projects handled on Upwork</p>
     </div>
   </footer>
 
@@ -821,13 +829,6 @@
         img.alt = "Rastin";
         extra.append(img);
       }
-      const reply = String(SITE.replyTime || "").trim();
-      if (reply) {
-        const p = document.createElement("p");
-        p.className = "reply";
-        p.textContent = "I reply within " + reply;
-        extra.append(p);
-      }
       const quote = SITE.testimonial || {};
       const text = String(quote.quote || "").trim();
       if (text) {
@@ -855,6 +856,14 @@
         }
         extra.append(block);
       }
+    }
+
+    const replyValue = String(SITE.replyTime || "").trim();
+    const replyLine = document.getElementById("reply-line");
+    if (replyValue) {
+      const phrase = /[.!?]$/.test(replyValue) ? replyValue : replyValue + ".";
+      replyLine.textContent = "I reply within " + phrase;
+      replyLine.hidden = false;
     }
 
     document.querySelectorAll("[data-upwork]").forEach((link) => {
