@@ -8,3 +8,28 @@
 @media(max-width:950px){.hero{grid-template-columns:minmax(0,1fr) minmax(260px,320px);column-gap:2rem}.style-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.shell{width:calc(100% - 32px)}.hero{grid-template-columns:1fr;grid-template-areas:'intro' 'chooser' 'player';gap:1.05rem;padding:2.1rem 0 2.4rem}.header{padding:12px 0}.header .brand img{width:32px;height:32px}.header .brand small{display:none}.header nav{gap:.65rem}.header nav a{font-size:.82rem}.nav-cta{padding:.35rem .5rem}.kicker{margin-bottom:.65rem;font-size:.8rem}.lede{font-size:1rem;margin:.7rem 0}.hero-actions{margin:.7rem 0}.hero-actions .cta,.hero-actions .text-link{font-size:.875rem}.style-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.38rem}.style-grid button{min-height:44px;padding:.42rem .3rem;justify-content:center;text-align:center;font-size:.86rem}.style-grid .swatch,.style-grid small:not(.inline){display:none}.style-grid small.inline{font-size:.68rem}.chooser-label{font-size:.78rem}.chooser #style-note{margin:.55rem 0 .15rem;font-size:.9rem}.compare{gap:1rem}.compare button{font-size:.84rem}.playercard{width:min(100%,322px);justify-self:center}.service,.brief-section{grid-template-columns:1fr;gap:.75rem}.footer{gap:.5rem;font-size:.82rem}}
 @media(max-width:370px){.shell{width:calc(100% - 24px)}.style-grid small.inline{display:block}.header nav{gap:.5rem}.header nav a{font-size:.78rem}}
+
+:root{color-scheme:light;--bg:#dee78f;--ink:#17233b;--panel:#fff8eb;--surface:#fbf0dc;--muted:#4b5569;--line:#17233b;--lime:#2447a8;--ink-on:#fff8eb}
+body{background:var(--bg);position:relative}
+.wallpaper{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.wallpaper svg{display:block;width:100%;height:100%}
+header,main,footer,.preview-notice{position:relative;z-index:1}
+.preview-notice{background:#17233b;color:#fff8eb;text-align:center;padding:.3rem .6rem;font-size:.72rem;letter-spacing:.12em;font-weight:750}
+.header{margin-top:1.15rem;background:#fff8eb;border:2px solid #17233b;border-radius:18px;padding:12px 17px;box-shadow:4px 4px #17233b}
+.brand img{border-radius:10px}.nav-cta{background:#fff8eb}.header nav a{color:#17233b}
+.hero{gap:clamp(1.35rem,4vw,3.4rem);padding-top:clamp(2.2rem,6vw,5.5rem);padding-bottom:4rem}
+.intro,.chooser,.service,.brief-section,.details,.footer{background:var(--panel);border:2px solid var(--line);border-radius:24px;box-shadow:6px 6px #17233b}
+.intro{padding:clamp(1.25rem,4vw,2.65rem)}h1{font-size:clamp(2.8rem,5.5vw,5.7rem)}.intro .lede{margin-bottom:1rem}
+.chooser{padding:clamp(.8rem,2.5vw,1.4rem);margin:0}.chooser-label{color:#17233b}
+.studio-credit{display:inline-flex;gap:.45rem;align-items:center;margin-top:1rem;border:1px solid #8f96a4;background:#fff8eb;border-radius:999px;padding:.15rem .65rem .15rem .28rem;font-size:.8rem;color:#17233b}
+.studio-credit img{object-fit:contain}
+.playercard{background:#17233b;border:2px solid #17233b;color:#fff8eb;box-shadow:6px 6px #17233b40}
+.playerbar,.playercard figcaption span{color:#e8e3d8}.playerbar span:last-child{color:#dee78f}
+.play{background:#dee78f;color:#17233b;border-color:#17233b}.play:hover{background:#f4f5bd}
+.offer-chip{background:#edeeb8;color:#17233b;border-color:#17233b}.offer-chip strong{color:#17233b}
+.cta{background:#2447a8;color:#fff8eb}.cta:hover{background:#17233b}.text-link,.kicker{color:#2447a8}
+.style-grid button,.compare button,select,textarea,.brief,.offer,.details details{background:#fff8eb!important;color:#17233b!important;border-color:#888f9d}
+.style-grid button[aria-pressed=true]{background:#e5eaae!important;border-color:#17233b}.style-grid .swatch{color:#fff;background:#17233b}.style-grid .swatch.box,.style-grid .swatch.hormozi{background:#f9cb56;color:#17233b}
+.service,.brief-section,.details{padding:clamp(1.15rem,4vw,2.6rem);margin:0 0 3.4rem}.footer{padding:1rem;margin-bottom:0}.skip{z-index:3}
+@media(max-width:760px){.shell{width:calc(100% - 34px)}.header{margin-top:.9rem;gap:.4rem;padding:9px}.header nav{gap:.55rem}.header nav a{font-size:.72rem}.header nav .nav-cta{padding:.35rem .45rem}.brand img{width:30px;height:30px}.brand small{font-size:.53rem}.hero{gap:1.65rem}.playercard{width:100%;margin:auto}.style-grid button{min-width:0}}
+@media(max-width:390px){.header nav a:first-child{display:none}.style-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
